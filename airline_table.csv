@@ -1,551 +1,77 @@
 Airline Name,Score,No of Reviews
-AB Aviation,4,3
-Adria Airways,6,91
-Aegean Airlines,7,735
-Aer Lingus,5,967
-Aero VIP,9,3
-Aerocaribbean,3,3
-Aeroflot Russian Airlines,6,592
-AeroItalia,2,1
-Aerolineas Argentinas,5,240
-Aeromar,3,9
-Aeromexico,4,672
-Aerosur,5,11
-Africa World Airlines,3,9
-Afriqiyah Airways,5,29
-Aigle Azur,4,14
-Air Algerie,4,48
-Air Antilles,3,4
-Air Arabia,3,152
-Air Astana,8,241
-Air Austral,5,47
-Air Bagan,6,16
-Air Berlin,5,483
-Air Botswana,6,23
-Air Burkina,6,2
-Air Busan,9,20
-Air Cairo,5,14
-Air Canada,4,2214
-Air Canada rouge,3,1211
-Air Caraibes,4,24
-Air China,4,753
-Air Corsica,6,10
-Air Costa,8,1
-Air Cote d'Ivoire,1,1
-Air Djibouti,7,2
-Air Dolomiti,6,78
-Air Europa,4,478
-Air France,5,1270
-Air Greenland,4,16
-Air Iceland Connect,7,3
-Air India,4,1184
-Air India Express,3,77
-Air Italy,5,31
-Air Juan,1,23
-Air KBZ,8,9
-Air Koryo,6,54
-Air Labrador,2,1
-Air Macau,4,25
-Air Madagascar,3,28
-Air Malawi,4,2
-Air Malta,5,176
-Air Mauritius,5,191
-Air Mediterranee,4,5
-Air Memphis,3,20
-Air Moldova,5,43
-Air Namibia,6,83
-Air New Zealand,5,816
-Air Niugini,4,51
-Air North Yukon's Airline,7,4
-Air Nostrum,6,44
-Air Panama,4,14
-Air Pegasus,4,4
-Air Rarotonga,10,2
-Air Serbia,5,259
-Air Seychelles,4,74
-Air Tahiti Nui,4,111
-Air Tanzania,2,20
-Air Transat,5,734
-Air Vanuatu,5,58
-Air Zimbabwe,4,24
-AirAsia,5,893
-AirAsia India,4,120
-AirAsia Philippines,3,74
-AirAsia X,7,380
-AirAsia Zest,6,31
-airBaltic,4,255
-airblue,4,48
-Aircalin,6,42
-Airlink,6,50
-Airnorth,6,26
-AirSWIFT,5,4
-Akasa Air,5,51
-Alaska Airlines,4,962
-Alitalia,5,692
-Allegiant Air,3,1916
-Alliance Air,3,29
-Alliance Airlines,2,5
-Amaszonas,4,16
 American Airlines,2,5655
-American Eagle,4,160
-ANA All Nippon Airways,8,565
-AnadoluJet,4,22
-Andes Líneas Aéreas,1,4
-Ariana Afghan Airlines,6,1
-Arik Air,3,54
-Arkefly,5,40
-Arkia Israeli Airlines,4,25
-Armenia Air Company,1,2
-Asiana Airlines,8,499
-ASKY Airlines,3,23
-ATA Airlines,2,2
-Atlantic Airways,9,10
-Atlasglobal,6,75
-Auric Air,10,1
-Aurigny Air,6,62
-Austrian Airlines,5,716
-Avelo Airlines,3,89
-Avianca,3,644
-Avianca Brazil,6,22
-Avianca Ecuador,4,30
-Avior Airlines,3,9
-Azerbaijan Airlines,7,68
-Azul Airlines,6,92
-Azur Air Germany,1,2
-BA CityFlyer,8,72
-Badr Airlines,8,1
-Bahamasair,3,57
-Bamboo Airways,5,37
-Bangkok Airways,8,404
-Bassaka Air,8,9
-Batik Air,5,118
-Beijing Capital Airlines,6,5
-Belavia,6,45
-Berjaya Air,8,12
-BH Air,6,9
-Bhutan Airlines,6,6
-Biman Bangladesh Airlines,6,99
-Binter Canarias,7,14
-Blu-express,4,14
-Blue Air,3,142
-Blue Islands,6,48
-Blue Panorama Airlines,2,35
-Blue1,5,27
-Bluebird Airways,1,7
-bmi Regional,5,58
-Boliviana de Aviacion,5,23
-BoraJet,1,1
-Boutique Air,3,38
-Breeze Airways,3,185
-British Airways,5,3602
-Brussels Airlines,5,537
-Buddha Air,4,14
-Bulgaria Air,6,113
-Buraq Air,7,1
-Buta Airways,4,9
-Camair-Co,1,2
-Cambodia Airways,4,2
-Cambodia Angkor Air,4,85
-Cambodia Bayon Airlines,3,1
-Canadian North,6,7
-Canaryfly,5,6
-Cape Air,3,41
-Caribbean Airlines,5,105
-Carpatair,4,10
-Cathay Dragon,7,62
-Cathay Pacific Airways,7,1400
-Cayman Airways,3,24
-Cebu Pacific,4,379
-CemAir,3,3
-Central Mountain Air,5,11
-China Airlines,6,456
-China Eastern Airlines,5,665
-China Southern Airlines,8,1978
-China United Airlines,4,5
-Citilink,6,60
-CityJet,6,100
-Coastal Aviation,8,4
-Cobalt,6,18
-Comair,5,50
-Condor Airlines,4,428
-Conviasa,8,5
-Copa Airlines,4,396
-Corendon Airlines,3,47
-Corsair,5,48
-Croatia Airlines,6,89
-CSA Czech Airlines,5,227
-Cubana Airlines,4,102
-Cyprus Airways,3,10
-Danish Air Transport,7,5
-Darwin Airline,6,40
-Delta Air Lines,4,2844
-Dimonim Air,7,1
-Dniproavia,8,8
-Dragonair,7,174
-Druk Air,8,20
-Dynamic International Airways,1,1
-Eastar Jet,5,14
-Eastern Airlines,1,3
-Eastern Airways,5,63
-Easyfly,5,7
-easyJet,5,1446
-Edelweiss Air,6,100
-Egyptair,5,452
-El Al Israel Airlines,5,287
-Ellinair,8,14
-Emirates,5,2283
-Eritrean Airlines,6,6
-Ernest Airlines,3,4
-Estonian Air,6,44
-Eswatini Air,9,1
-Ethiopian Airlines,5,566
-Etihad Airways,4,1696
-euroAtlantic Airways,2,16
-Europe Airpost,9,1
-Eurowings,3,430
-EVA Air,8,630
-Evelop Airlines,3,6
-EWA Air,1,1
-Far Eastern Air Transport,4,4
-fastjet,4,33
-Felix Airways,8,2
-Fiji Airways,5,296
-Finnair,5,866
-Firefly,7,76
-Flair Airlines,3,872
-Fly540.com,4,34
-flyadeal,2,19
-FlyArystan,7,7
-flybe,6,4
-flydubai,3,388
-Flynas,2,54
-FLYONE,1,14
-FlySafair,4,110
-FMI Air,10,2
-Freebird Airlines,5,55
-French Bee,3,82
-Frontier Airlines,2,3348
-Garuda Indonesia,8,880
-Georgian Airways,3,54
-Germania Airline,5,19
-Germanwings,6,145
-Go First,2,191
-GoAir,2,227
-Gol Transportes Aéreos,4,81
-Golden Myanmar Airlines,9,3
-Grand Cru Airlines,10,1
-Greater Bay Airlines,3,4
-Gulf Air,5,370
-Hainan Airlines,8,403
-Hawaiian Airlines,5,518
-Helvetic Airways,7,30
-Henan Airlines,8,1
-Hi Fly,6,22
-Himalaya Airlines,1,1
-HiSky,5,4
-HK Express,5,87
-Hong Kong Airlines,5,147
-HOP!,6,13
-Horizon Air,6,25
-Hunnu Air,9,1
-Iberia,5,863
-Iberia Express,3,69
-Iberojet,1,1
-Icelandair,5,677
-IndiGo,6,444
-Insel Air,3,76
-Intercaribbean Airways,2,8
-Interjet,2,214
-InterSky,6,8
-Iran Air,5,66
-Iran Aseman Airlines,5,7
-Iraqi Airways,5,4
-Island Air,4,34
-Israir Airlines,3,24
-ITA Airways,2,103
-Japan Airlines,7,398
-Jazeera Airways,2,51
-Jazz,8,5
-JC International Airlines,1,1
-Jeju Air,4,22
-Jet Airways,5,1060
-Jet2.com,7,565
-Jetairfly,5,22
-Jetblue Airways,3,1544
-JetSmart,2,10
-Jetstar Airways,4,1250
-Jetstar Asia,5,200
-Jetstar Japan,2,40
-Jetstar Pacific,3,110
-JetsuiteX,10,1
-Jin Air,7,19
-Joon,3,11
-Jordan Aviation,5,2
-Juneyao Airlines,5,38
-Kam Air,3,28
-Kan Air,6,2
-Karthago Airlines,3,38
-KD Air,1,1
-Kenya Airways,4,425
-Kish Airlines,5,3
-KLM Royal Dutch Airlines,6,1501
-Korean Air,7,557
-Kulula,3,85
-Kuwait Airways,4,308
-La Compagnie,6,45
-LAM Mozambique,3,32
-LAN Airlines,6,332
-LAN Colombia,6,8
-LAN Peru,4,42
-Lao Airlines,7,4
-Lao Skyway,8,72
-LATAM Airlines,3,422
-Laudamotion,3,35
-LC Perú,4,14
-Level,3,73
-LIAT,4,119
-Libyan Airlines,5,16
-Lion Air,3,204
-Loch Lomond Seaplanes,8,2
-Loganair,5,32
-LOT Polish Airlines,4,652
-Lubeck Air,10,2
-Lucky Air,3,7
-Lufthansa,5,2274
-Luxair,6,86
-Lynx Air,3,245
-Mack Air,9,1
-Madagasikara Airways,10,2
-Mahan Air,8,30
-Malawian Airlines,4,12
-Malaysia Airlines,6,1342
-Maldivian,5,4
-Malindo Air,4,351
-Malmo Aviation,7,9
-Mandarin Airlines,8,4
-Mango Airlines,3,116
-Mann Yadanarpon Airlines,8,2
-Manta Air,9,1
-Martinair,3,22
-Mauritania Airlines,3,2
-Maya Island Air,1,2
-MAYAir,1,1
-MEGA Maldives Airlines,4,1
-Meridiana,5,108
-MIAT Mongolian Airlines,6,34
-Middle East Airlines,6,104
-Mihin Lanka,5,6
-Mokulele Airlines,3,13
-Moldavian Airlines,8,5
-Monarch Airlines,6,452
-Montenegro Airlines,5,19
-Motor Sich Airlines,6,3
-Myanmar Airways,8,27
-Myanmar National Airlines,8,11
-NAM Air,4,13
-Nature Air,2,16
-Nauru Airlines,9,2
-Nepal Airlines,6,32
-NextJet,3,1
-NIKI,8,42
-Nile Air,8,1
-Nok Air,5,144
-NokScoot,5,2
-Nordavia,6,4
-Nordic Regional Airlines,6,1
-Nordica,6,3
-NordStar,7,1
-Nordwind Airlines,9,2
-Norse Atlantic Airways,4,51
-Norwegian,5,1310
-Nouvelair,3,17
-Novair,7,1
-Novoair,4,2
-Okay Airways,6,4
-Olympic Air,7,92
-Oman Air,6,469
-Omni Air International,4,11
-Onur Air,5,133
-Openskies,6,65
-Orient Thai Airlines,7,41
-Pacific Airlines,3,13
-Pakistan Intl Airlines,5,161
-PAL Express,4,9
-Pan Pacific Airlines,1,1
-Passaredo,3,3
-Passion Air,3,3
-PAWA Dominicana,5,2
-Peach Aviation,4,60
-Pegasus Airlines,4,395
-PenAir,3,3
-Peruvian Airlines,2,43
-Petroleum Air Services,6,3
-Philippine Airlines,5,852
-Phuket Air,2,40
-PLAY,5,171
-Pobeda Airlines,2,38
-Porter Airlines,4,339
-Precision Air,3,87
-Primera Air,3,7
-Privilege Style,5,13
-Qantas Airways,6,1808
-QantasLink,7,120
-Qatar Airways,7,2231
-Qazaq Air,9,2
-Ravn Alaska,1,14
-Ravn Alaska,4,9
-Red Wings Airlines,3,4
-Regent Airways,5,22
-Regional Express,7,87
-Rex Airlines,8,50
-Rhein-Neckar Air,10,1
-Rossiya Airlines,6,44
-Royal Air Maroc,4,330
-Royal Brunei Airlines,7,358
-Royal Jordanian Airlines,5,370
-Rwandair,5,91
-Ryanair,4,2194
-S7 Siberia Airlines,7,66
-SA Express,5,45
-Safarilink,8,2
-Safi Airways,5,10
-Salam Air,2,12
-Sansa Airlines,5,4
-Santa Barbara Airlines,5,25
-SAS Scandinavian,4,866
-SATA Air Azores,4,154
-SATA International,4,110
-SATENA,5,2
-Saudi Arabian Airlines,5,399
-SCAT Airlines,7,4
-Scoot,5,642
-Seaborne Airlines,2,15
-SereneAir,5,12
-Shaheen Air,7,12
-Shandong Airlines,5,24
-Shanghai Airlines,5,72
-Shenzhen Airlines,4,42
-Sichuan Airlines,5,49
-SilkAir,7,215
-Silver Airways,2,187
-Singapore Airlines,7,1469
-Sky Airline,4,49
-Sky Express Airlines,3,77
-Skybus,3,3
-Skymark Airlines,8,17
-Skytrans Airlines,5,2
-SkyUp Airlines,3,3
-SkyWest Airlines,7,38
-SkyWork Airlines,5,2
-Small Planet Airlines,6,85
-Smartavia,1,3
-SmartLynx Airlines,3,13
-SmartWings,4,92
-Sol Líneas Aéreas,1,1
-Solomon Airlines,6,10
-Somon Air,4,3
-South African Airways,6,437
-Southwest Airlines,4,1750
-SpiceJet,4,571
 Spirit Airlines,2,4962
-Spring Airlines,4,63
-SriLankan Airlines,6,611
-Sriwijaya Air,4,55
-Star Peru,3,20
-StarFlyer,8,6
-Sudan Airways,1,1
-Sun Country Airlines,3,346
-Sun-Air,10,2
-SunExpress,4,63
-Sunwing Airlines,3,719
-Suparna Airlines,5,1
-Super Air Jet,2,7
-Surinam Airways,5,23
-SVG Air,6,1
-Swiss Intl Air Lines,6,986
-Swoop,3,714
-SyrianAir,3,23
-T'Way Air,4,15
-TAAG Angola Airlines,4,60
-TACA Airlines,7,80
-TACA Regional,6,3
-TACV Cabo Verde Airlines,3,27
-TAG Airlines,3,13
-Tailwind Airlines,5,3
-TAM Airlines,5,226
-TAME,2,37
-Tame Línea Aérea Del Ecuador,2,12
-TAP Portugal,4,1431
-TAR Aerolineas,4,9
-TAROM Romanian,6,174
-Thai AirAsia,5,98
-Thai Airways,6,988
-Thai Lion Air,3,153
-Thai Smile Airways,7,253
-Thomas Cook Airlines,5,642
-Thomas Cook Airlines Belgium,5,5
-Thomas Cook Airlines Scandinavia,6,9
-Thomson Airways,6,586
-Tianjin Airlines,7,15
-Tibet Airlines,8,1
-Tigerair,6,185
-Tigerair Australia,3,506
-Tigerair Taiwan,3,8
-Titan Airways,7,30
-Transaero Airlines,5,55
-TransAsia Airways,8,7
-Transavia,4,245
-TransNusa,5,1
-Trigana Air,8,2
-Tropic Air Belize,5,5
-TUI Airways,5,73
-TUIfly,4,65
-TUIfly Nordic,5,1
-Tunisair,5,80
-Turkish Airlines,4,2333
-Turkmenistan Airlines,4,40
-TUS Airways,10,2
-Uganda Airlines,6,5
-Ukraine International,4,391
-Ultra Air,6,3
 United Airlines,3,4643
-UP by El Al,4,4
-Ural Airlines,4,19
-US Airways,4,460
-US-Bangla Airlines,6,6
-Utair Aviation,6,10
-Uzbekistan Airways,5,72
-V Air,5,7
-Vanilla Air,5,13
-ViaAir,2,11
-VietJet Air,3,566
-Vietnam Airlines,6,670
-Virgin America,7,311
-Virgin Atlantic,5,828
-Virgin Australia,5,951
-Vistara,7,221
-Viva Air,1,70
-VivaAerobús,2,124
-VivaColombia,2,48
-VLM Airlines,5,46
-Volaris,2,395
-Volotea,5,283
-Voyage Air,1,1
-Vueling Airlines,3,1193
-Wamos Air,4,15
-WestJet Airlines,4,976
-Wideroe,3,23
-Winair,2,7
-Wingo,2,22
-Wings Air,3,21
+British Airways,5,3602
+Frontier Airlines,2,3348
+Delta Air Lines,4,2844
+Turkish Airlines,4,2333
+Emirates,5,2283
+Lufthansa,5,2274
+Qatar Airways,7,2231
+Air Canada,4,2214
+Ryanair,4,2194
+China Southern Airlines,8,1978
+Allegiant Air,3,1916
+Qantas Airways,6,1808
+Southwest Airlines,4,1750
+Etihad Airways,4,1696
+Jetblue Airways,3,1544
+KLM Royal Dutch Airlines,6,1501
+Singapore Airlines,7,1469
+easyJet,5,1446
+TAP Portugal,4,1431
+Cathay Pacific Airways,7,1400
+Malaysia Airlines,6,1342
 Wizz Air,3,1312
-World2Fly,1,3
+Norwegian,5,1310
+Air France,5,1270
+Jetstar Airways,4,1250
+Air Canada rouge,3,1211
+Vueling Airlines,3,1193
+Air India,4,1184
+Jet Airways,5,1060
+Thai Airways,6,988
+Swiss Intl Air Lines,6,986
+WestJet Airlines,4,976
+Aer Lingus,5,967
+Alaska Airlines,4,962
+Virgin Australia,5,951
+AirAsia,5,893
+Garuda Indonesia,8,880
+Flair Airlines,3,872
+SAS Scandinavian,4,866
+Finnair,5,866
+Iberia,5,863
+Philippine Airlines,5,852
+Virgin Atlantic,5,828
+Air New Zealand,5,816
+Air China,4,753
+Aegean Airlines,7,735
+Air Transat,5,734
+Sunwing Airlines,3,719
+Austrian Airlines,5,716
+Swoop,3,714
+Alitalia,5,692
+Icelandair,5,677
+Aeromexico,4,672
+Vietnam Airlines,6,670
+China Eastern Airlines,5,665
+LOT Polish Airlines,4,652
+Avianca,3,644
+Scoot,5,642
+Thomas Cook Airlines,5,642
+EVA Air,8,630
+SriLankan Airlines,6,611
+Aeroflot Russian Airlines,6,592
+Thomson Airways,6,586
 WOW air,3,579
-Xiamen Airlines,5,119
-XL Airways France,5,78
-Yakutia Airlines,6,4
-Yangon Airways,9,4
-Yemenia,4,24
-Yeti Airlines,4,5
-Zambia Airways,7,1
-ZIPAIR,4,48
+SpiceJet,4,571
+Ethiopian Airlines,5,566
+VietJet Air,3,566
+Jet2.com,7,565
+ANA All Nippon Airways,8,565
+Korean Air,7,557
+Brussels Airlines,5,537
+Hawaiian Airlines,5,518
+Tigerair Australia,3,506

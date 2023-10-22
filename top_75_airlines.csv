@@ -1,4 +1,4 @@
-Airline Name,Score,No of Reviews,Airline Reviews Link,No_of_Pages
+Airline_Name,Score,No_of_Reviews,Airline_Reviews_Link,No_of_Pages
 American Airlines,2,5775,https://www.airlinequality.com/airline-reviews/american-airlines/?sortby=post_date%3ADesc&pagesize=100,58
 Spirit Airlines,2,5042,https://www.airlinequality.com/airline-reviews/spirit-airlines/?sortby=post_date%3ADesc&pagesize=100,51
 United Airlines,3,4758,https://www.airlinequality.com/airline-reviews/united-airlines/?sortby=post_date%3ADesc&pagesize=100,48

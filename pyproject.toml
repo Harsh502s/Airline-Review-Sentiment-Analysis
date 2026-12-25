@@ -62,7 +62,7 @@ dev = ["pytest", "httpx", "ruff"]
 packages = ["src/airline_reviews"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 testpaths = ["tests"]
 
 [tool.ruff.lint]

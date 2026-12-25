@@ -1,0 +1,115 @@
+version: 2
+
+models:
+  - name: stg_reviews
+    description: Clean review table written by the Python pipeline.
+    columns:
+      - name: review_id
+        data_tests:
+          - unique
+          - not_null
+  - name: dim_airline
+    description: One row per airline.
+    columns:
+      - name: airline_key
+        data_tests:
+          - unique
+          - not_null
+      - name: airline
+        data_tests:
+          - unique
+          - not_null
+  - name: dim_route
+    description: One row per route.
+    columns:
+      - name: route_key
+        data_tests:
+          - unique
+          - not_null
+      - name: route
+        data_tests:
+          - unique
+          - not_null
+  - name: dim_cabin
+    description: One row per cabin.
+    columns:
+      - name: cabin_key
+        data_tests:
+          - unique
+          - not_null
+      - name: cabin
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [economy, premium-economy, business, first, unknown]
+  - name: dim_date
+    description: One row per review day.
+    columns:
+      - name: date_key
+        data_tests:
+          - unique
+          - not_null
+      - name: date_day
+        data_tests:
+          - unique
+          - not_null
+  - name: fact_review
+    description: One row per review.
+    columns:
+      - name: review_id
+        data_tests:
+          - unique
+          - not_null
+      - name: airline_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_airline')
+                field: airline_key
+      - name: route_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_route')
+                field: route_key
+      - name: cabin_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_cabin')
+                field: cabin_key
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: source
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [A, B]
+      - name: split
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [train, val, test, external]
+      - name: label
+        description: 1 positive, 0 negative, null unlabelled.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
+      - name: language
+        description: ISO 639-1 code.
+        data_tests:
+          - not_null

@@ -1,0 +1,9 @@
+{
+  "setup": "all queries through each method in a fresh process; ONNX threads=1, enable_cpu_mem_arena=False (dense and cross-encoder); Windows laptop, Qdrant Cloud; query path only, without the web app",
+  "methods": {
+    "bm25": {"peak_mb": 178, "p50_ms": 176},
+    "hybrid": {"peak_mb": 328, "p50_ms": 179},
+    "bm25_rerank": {"peak_mb": 397, "p50_ms": 3133},
+    "hybrid_rerank": {"peak_mb": 508, "p50_ms": 2845}
+  }
+}

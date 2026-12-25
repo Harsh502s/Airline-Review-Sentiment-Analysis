@@ -1,0 +1,131 @@
+{
+  "n": 20,
+  "sample": "stratified by judge grade (8 grade-2, 6 grade-1, 6 grade-0), seed 42",
+  "checker": "the coding agent (an LLM), blind to the judge's grade; not a human",
+  "exact_agreement": 0.65,
+  "kappa_3class": 0.46,
+  "binary_grade2_agreement": 0.85,
+  "kappa_binary": 0.71,
+  "items": [
+    {
+      "q": "p09",
+      "review_id": "a-57591",
+      "judge": 1,
+      "check": 1
+    },
+    {
+      "q": "e10",
+      "review_id": "a-62680",
+      "judge": 0,
+      "check": 1
+    },
+    {
+      "q": "p08",
+      "review_id": "a-16965",
+      "judge": 1,
+      "check": 1
+    },
+    {
+      "q": "p09",
+      "review_id": "a-5561",
+      "judge": 1,
+      "check": 2
+    },
+    {
+      "q": "n05",
+      "review_id": "a-96671",
+      "judge": 0,
+      "check": 0
+    },
+    {
+      "q": "e06",
+      "review_id": "a-98071",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "p13",
+      "review_id": "a-89201",
+      "judge": 1,
+      "check": 2
+    },
+    {
+      "q": "f03",
+      "review_id": "a-30695",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "e10",
+      "review_id": "a-92157",
+      "judge": 0,
+      "check": 1
+    },
+    {
+      "q": "e02",
+      "review_id": "a-70686",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "e03",
+      "review_id": "a-53949",
+      "judge": 0,
+      "check": 1
+    },
+    {
+      "q": "f06",
+      "review_id": "a-12195",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "e05",
+      "review_id": "a-55394",
+      "judge": 1,
+      "check": 1
+    },
+    {
+      "q": "f08",
+      "review_id": "a-43623",
+      "judge": 0,
+      "check": 0
+    },
+    {
+      "q": "p07",
+      "review_id": "a-51920",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "p04",
+      "review_id": "a-82274",
+      "judge": 1,
+      "check": 2
+    },
+    {
+      "q": "e12",
+      "review_id": "b-95962",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "p03",
+      "review_id": "a-37433",
+      "judge": 2,
+      "check": 2
+    },
+    {
+      "q": "e03",
+      "review_id": "a-53979",
+      "judge": 0,
+      "check": 1
+    },
+    {
+      "q": "e07",
+      "review_id": "a-9851",
+      "judge": 2,
+      "check": 2
+    }
+  ]
+}

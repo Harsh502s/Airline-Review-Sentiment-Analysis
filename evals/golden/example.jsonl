@@ -1,0 +1,2 @@
+{"id": "ex1", "question": "What do passengers say about lost baggage on Testair?", "query": "lost baggage", "filters": {"airline": "Testair"}, "relevant_ids": ["a-2"]}
+{"id": "ex2", "question": "How is the food on Nowhere Air?", "filters": {"airline": "Nowhere Air"}, "relevant_ids": []}

@@ -1,0 +1,9 @@
+# Allow-list: nothing else (data, keys, venvs, raw CSVs) reaches the image.
+*
+!pyproject.toml
+!README.md
+!src/**
+!ui/**
+!reports/forecast.json
+**/__pycache__
+**/*.pyc

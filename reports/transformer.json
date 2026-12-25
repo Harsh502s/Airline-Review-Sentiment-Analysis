@@ -1,0 +1,2002 @@
+{
+  "model": "distilbert-base-multilingual-cased",
+  "args": {
+    "data": "data/clean/reviews.parquet",
+    "baseline": "data/models/baseline_predictions.parquet",
+    "baseline_column": "linear_svm",
+    "model": "distilbert-base-multilingual-cased",
+    "out": "data/transformer_out",
+    "epochs": 3,
+    "batch": 16,
+    "max_len": 384,
+    "lr": 2e-05,
+    "limit": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 0.3941987641397297,
+      "val_macro_f1": 0.9353439010025806
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.2693289668217621,
+      "val_macro_f1": 0.9372803625757824
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.21912070441314674,
+      "val_macro_f1": 0.9393127891315226
+    }
+  ],
+  "fp32": {
+    "temperature": 1.6115424721225102,
+    "file_mb": 539.065894,
+    "splits": {
+      "external": {
+        "n": 2481,
+        "positive_rate": 0.343409915356711,
+        "macro_f1": 0.9310761789600968,
+        "accuracy": 0.9387343812978638,
+        "brier": 0.04737048559475158,
+        "pr_auc_positive": 0.9602111079768862,
+        "pr_auc_negative": 0.9881534207468816,
+        "ci95": {
+          "macro_f1": [
+            0.9209455811515007,
+            0.9415400680537833
+          ],
+          "pr_auc_positive": [
+            0.9474354809524651,
+            0.9720856386288538
+          ],
+          "pr_auc_negative": [
+            0.9833916012990448,
+            0.991948180835445
+          ]
+        },
+        "ece": 0.015830571580969514,
+        "reliability": [
+          {
+            "bin": 0,
+            "n": 1537,
+            "mean_predicted": 0.026384937925665368,
+            "observed": 0.02797657774886142
+          },
+          {
+            "bin": 1,
+            "n": 64,
+            "mean_predicted": 0.13316570629831403,
+            "observed": 0.203125
+          },
+          {
+            "bin": 2,
+            "n": 40,
+            "mean_predicted": 0.25040815584361553,
+            "observed": 0.525
+          },
+          {
+            "bin": 3,
+            "n": 17,
+            "mean_predicted": 0.35374593033510093,
+            "observed": 0.47058823529411764
+          },
+          {
+            "bin": 4,
+            "n": 21,
+            "mean_predicted": 0.46071959251449224,
+            "observed": 0.7619047619047619
+          },
+          {
+            "bin": 5,
+            "n": 25,
+            "mean_predicted": 0.5510080051422119,
+            "observed": 0.76
+          },
+          {
+            "bin": 6,
+            "n": 26,
+            "mean_predicted": 0.655106416115394,
+            "observed": 0.6538461538461539
+          },
+          {
+            "bin": 7,
+            "n": 41,
+            "mean_predicted": 0.7514046692266697,
+            "observed": 0.8292682926829268
+          },
+          {
+            "bin": 8,
+            "n": 66,
+            "mean_predicted": 0.8562683183135409,
+            "observed": 0.8333333333333334
+          },
+          {
+            "bin": 9,
+            "n": 644,
+            "mean_predicted": 0.9672463709338112,
+            "observed": 0.9720496894409938
+          }
+        ],
+        "slices": {
+          "airline": [
+            {
+              "airline": "Turkish Airlines",
+              "n": 306,
+              "positive_rate": 0.9215686274509803,
+              "macro_f1": 0.7560753410617898,
+              "accuracy": 0.8856209150326797,
+              "brier": 0.08390697852243462,
+              "pr_auc_positive": 0.9995718160696393,
+              "pr_auc_negative": 0.9523471679090754
+            },
+            {
+              "airline": "American Airlines",
+              "n": 118,
+              "positive_rate": 0.1694915254237288,
+              "macro_f1": 0.9846414161134973,
+              "accuracy": 0.9915254237288136,
+              "brier": 0.012918646554461403,
+              "pr_auc_positive": 0.9785714285714289,
+              "pr_auc_negative": 0.9983326073157686
+            }
+          ],
+          "cabin": [
+            {
+              "cabin": "economy",
+              "n": 1936,
+              "positive_rate": 0.28615702479338845,
+              "macro_f1": 0.9202046471060623,
+              "accuracy": 0.9359504132231405,
+              "brier": 0.047788249373563976,
+              "pr_auc_positive": 0.9460774995375972,
+              "pr_auc_negative": 0.9900188104993031
+            },
+            {
+              "cabin": "business",
+              "n": 327,
+              "positive_rate": 0.6483180428134556,
+              "macro_f1": 0.9413558106169297,
+              "accuracy": 0.944954128440367,
+              "brier": 0.04993043168454751,
+              "pr_auc_positive": 0.9933820944519919,
+              "pr_auc_negative": 0.9633066759916812
+            },
+            {
+              "cabin": "premium-economy",
+              "n": 164,
+              "positive_rate": 0.3719512195121951,
+              "macro_f1": 0.9541661676049027,
+              "accuracy": 0.9573170731707317,
+              "brier": 0.038610480825429463,
+              "pr_auc_positive": 0.9599024668404816,
+              "pr_auc_negative": 0.9927860854255685
+            }
+          ],
+          "year": [
+            {
+              "year": "2024",
+              "n": 194,
+              "positive_rate": 0.5051546391752577,
+              "macro_f1": 0.9016200923479329,
+              "accuracy": 0.9020618556701031,
+              "brier": 0.08090878001237961,
+              "pr_auc_positive": 0.9763799653393949,
+              "pr_auc_negative": 0.9569574823653623
+            },
+            {
+              "year": "2021",
+              "n": 113,
+              "positive_rate": 0.46017699115044247,
+              "macro_f1": 0.9021645021645022,
+              "accuracy": 0.9026548672566371,
+              "brier": 0.078265552456225,
+              "pr_auc_positive": 0.9320825477188622,
+              "pr_auc_negative": 0.9606131912499126
+            },
+            {
+              "year": "2020",
+              "n": 263,
+              "positive_rate": 0.2661596958174905,
+              "macro_f1": 0.9107466063348417,
+              "accuracy": 0.9315589353612167,
+              "brier": 0.05108988998055947,
+              "pr_auc_positive": 0.9248757358926428,
+              "pr_auc_negative": 0.9926627246003736
+            },
+            {
+              "year": "2023",
+              "n": 485,
+              "positive_rate": 0.41237113402061853,
+              "macro_f1": 0.9131384769682642,
+              "accuracy": 0.9175257731958762,
+              "brier": 0.06129951450878546,
+              "pr_auc_positive": 0.9746266240664249,
+              "pr_auc_negative": 0.9873409515513389
+            },
+            {
+              "year": "2022",
+              "n": 238,
+              "positive_rate": 0.25210084033613445,
+              "macro_f1": 0.9202107279693487,
+              "accuracy": 0.9411764705882353,
+              "brier": 0.045307516687770374,
+              "pr_auc_positive": 0.9571718273403341,
+              "pr_auc_negative": 0.9881791681917709
+            },
+            {
+              "year": "2026",
+              "n": 414,
+              "positive_rate": 0.3864734299516908,
+              "macro_f1": 0.9444634146341464,
+              "accuracy": 0.9468599033816425,
+              "brier": 0.04459028988162129,
+              "pr_auc_positive": 0.9484179760770963,
+              "pr_auc_negative": 0.9879263241141094
+            },
+            {
+              "year": "2019",
+              "n": 511,
+              "positive_rate": 0.23874755381604695,
+              "macro_f1": 0.9471869101432246,
+              "accuracy": 0.9628180039138943,
+              "brier": 0.026263537439775487,
+              "pr_auc_positive": 0.9800936841419594,
+              "pr_auc_negative": 0.9968921123215413
+            },
+            {
+              "year": "2025",
+              "n": 263,
+              "positive_rate": 0.34220532319391633,
+              "macro_f1": 0.9618920354837152,
+              "accuracy": 0.9657794676806084,
+              "brier": 0.027204265378591892,
+              "pr_auc_positive": 0.9794705370935752,
+              "pr_auc_negative": 0.9946040319394835
+            }
+          ],
+          "language": [
+            {
+              "language": "en",
+              "n": 2282,
+              "positive_rate": 0.29491673970201576,
+              "macro_f1": 0.9383471353096757,
+              "accuracy": 0.9491673970201577,
+              "brier": 0.040222967647935065,
+              "pr_auc_positive": 0.9580710599445128,
+              "pr_auc_negative": 0.9901176049268847
+            }
+          ],
+          "english": [
+            {
+              "english": "non-en",
+              "n": 199,
+              "positive_rate": 0.8994974874371859,
+              "macro_f1": 0.687979094076655,
+              "accuracy": 0.8190954773869347,
+              "brier": 0.1293334803416625,
+              "pr_auc_positive": 0.985816004589747,
+              "pr_auc_negative": 0.7028765265435731
+            },
+            {
+              "english": "en",
+              "n": 2282,
+              "positive_rate": 0.29491673970201576,
+              "macro_f1": 0.9383471353096757,
+              "accuracy": 0.9491673970201577,
+              "brier": 0.040222967647935065,
+              "pr_auc_positive": 0.9580710599445128,
+              "pr_auc_negative": 0.9901176049268847
+            }
+          ]
+        },
+        "minus_baseline_ci95": {
+          "macro_f1": [
+            0.0005847834391123465,
+            0.022460372107069568
+          ],
+          "pr_auc_positive": [
+            -0.006746052429687741,
+            0.013434277351486806
+          ],
+          "pr_auc_negative": [
+            -0.000965682708422258,
+            0.00621535048676846
+          ]
+        }
+      },
+      "test": {
+        "n": 15345,
+        "positive_rate": 0.1791463017269469,
+        "macro_f1": 0.9418127824990357,
+        "accuracy": 0.9662430759204953,
+        "brier": 0.02735159978893978,
+        "pr_auc_positive": 0.9555702843862253,
+        "pr_auc_negative": 0.994690332960797,
+        "ci95": {
+          "macro_f1": [
+            0.936853953648202,
+            0.9464413437660059
+          ],
+          "pr_auc_positive": [
+            0.9492274813452822,
+            0.9616145078503331
+          ],
+          "pr_auc_negative": [
+            0.9931985635762881,
+            0.9959671835091156
+          ]
+        },
+        "ece": 0.014105116244606994,
+        "reliability": [
+          {
+            "bin": 0,
+            "n": 12139,
+            "mean_predicted": 0.02358105769491406,
+            "observed": 0.013839690254551446
+          },
+          {
+            "bin": 1,
+            "n": 349,
+            "mean_predicted": 0.13674894062786183,
+            "observed": 0.166189111747851
+          },
+          {
+            "bin": 2,
+            "n": 92,
+            "mean_predicted": 0.24611637174435283,
+            "observed": 0.3804347826086957
+          },
+          {
+            "bin": 3,
+            "n": 58,
+            "mean_predicted": 0.3374473380631414,
+            "observed": 0.3793103448275862
+          },
+          {
+            "bin": 4,
+            "n": 54,
+            "mean_predicted": 0.4496445098408946,
+            "observed": 0.4444444444444444
+          },
+          {
+            "bin": 5,
+            "n": 40,
+            "mean_predicted": 0.5516986295580864,
+            "observed": 0.45
+          },
+          {
+            "bin": 6,
+            "n": 62,
+            "mean_predicted": 0.6534948252862499,
+            "observed": 0.5
+          },
+          {
+            "bin": 7,
+            "n": 68,
+            "mean_predicted": 0.7523348121082082,
+            "observed": 0.5735294117647058
+          },
+          {
+            "bin": 8,
+            "n": 117,
+            "mean_predicted": 0.858332000227056,
+            "observed": 0.6752136752136753
+          },
+          {
+            "bin": 9,
+            "n": 2366,
+            "mean_predicted": 0.9723937203595926,
+            "observed": 0.9615384615384616
+          }
+        ],
+        "slices": {
+          "airline": [
+            {
+              "airline": "Jetstar",
+              "n": 156,
+              "positive_rate": 0.04487179487179487,
+              "macro_f1": 0.8213058419243986,
+              "accuracy": 0.9551282051282052,
+              "brier": 0.0361125269957304,
+              "pr_auc_positive": 0.8928571428571428,
+              "pr_auc_negative": 0.9996399112658068
+            },
+            {
+              "airline": "Avianca",
+              "n": 244,
+              "positive_rate": 0.03278688524590164,
+              "macro_f1": 0.8476333208442612,
+              "accuracy": 0.9795081967213115,
+              "brier": 0.01428748982167761,
+              "pr_auc_positive": 0.8589572192513368,
+              "pr_auc_negative": 0.9994373546362345
+            },
+            {
+              "airline": "VietJet Air",
+              "n": 165,
+              "positive_rate": 0.08484848484848485,
+              "macro_f1": 0.8651960784313726,
+              "accuracy": 0.9636363636363636,
+              "brier": 0.02237296967543524,
+              "pr_auc_positive": 0.9342224069114824,
+              "pr_auc_negative": 0.999398094615806
+            },
+            {
+              "airline": "Emirates",
+              "n": 206,
+              "positive_rate": 0.32524271844660196,
+              "macro_f1": 0.8794146341463415,
+              "accuracy": 0.8980582524271845,
+              "brier": 0.08820219284126142,
+              "pr_auc_positive": 0.9169150768589481,
+              "pr_auc_negative": 0.9747897162455386
+            },
+            {
+              "airline": "TAP Portugal",
+              "n": 292,
+              "positive_rate": 0.1815068493150685,
+              "macro_f1": 0.8880164705407424,
+              "accuracy": 0.934931506849315,
+              "brier": 0.05451898622026224,
+              "pr_auc_positive": 0.8556438518845593,
+              "pr_auc_negative": 0.9887449165412359
+            },
+            {
+              "airline": "Thai Airways",
+              "n": 113,
+              "positive_rate": 0.40707964601769914,
+              "macro_f1": 0.8900064892926671,
+              "accuracy": 0.8938053097345132,
+              "brier": 0.07687709107670979,
+              "pr_auc_positive": 0.9606593688792847,
+              "pr_auc_negative": 0.982129114655629
+            },
+            {
+              "airline": "Qatar Airways",
+              "n": 392,
+              "positive_rate": 0.6428571428571429,
+              "macro_f1": 0.8905486527991064,
+              "accuracy": 0.8979591836734694,
+              "brier": 0.08187472551854988,
+              "pr_auc_positive": 0.9795395285894805,
+              "pr_auc_negative": 0.9116337513455098
+            },
+            {
+              "airline": "Air India",
+              "n": 329,
+              "positive_rate": 0.20972644376899696,
+              "macro_f1": 0.8999232295725481,
+              "accuracy": 0.9361702127659575,
+              "brier": 0.047547992689383284,
+              "pr_auc_positive": 0.9277823331112603,
+              "pr_auc_negative": 0.990057369043637
+            },
+            {
+              "airline": "Aegean Airlines",
+              "n": 100,
+              "positive_rate": 0.29,
+              "macro_f1": 0.9047619047619048,
+              "accuracy": 0.92,
+              "brier": 0.06720030108985892,
+              "pr_auc_positive": 0.9561956293889528,
+              "pr_auc_negative": 0.9771826871818492
+            },
+            {
+              "airline": "Swiss International Air Lines",
+              "n": 164,
+              "positive_rate": 0.1951219512195122,
+              "macro_f1": 0.907000189024006,
+              "accuracy": 0.9451219512195121,
+              "brier": 0.046982773827089236,
+              "pr_auc_positive": 0.9080029268439961,
+              "pr_auc_negative": 0.9857037295076403
+            },
+            {
+              "airline": "Spirit Airlines",
+              "n": 1016,
+              "positive_rate": 0.05610236220472441,
+              "macro_f1": 0.914636617490795,
+              "accuracy": 0.9832677165354331,
+              "brier": 0.014888097623215624,
+              "pr_auc_positive": 0.8693849507650706,
+              "pr_auc_negative": 0.993812131233989
+            },
+            {
+              "airline": "Air New Zealand",
+              "n": 111,
+              "positive_rate": 0.22522522522522523,
+              "macro_f1": 0.9177371541501976,
+              "accuracy": 0.9459459459459459,
+              "brier": 0.03971882580689617,
+              "pr_auc_positive": 0.9605164093767871,
+              "pr_auc_negative": 0.9937972425020091
+            },
+            {
+              "airline": "Singapore Airlines",
+              "n": 198,
+              "positive_rate": 0.5252525252525253,
+              "macro_f1": 0.9189852700490999,
+              "accuracy": 0.9191919191919192,
+              "brier": 0.06282153071774658,
+              "pr_auc_positive": 0.9775409955284768,
+              "pr_auc_negative": 0.9646312923019915
+            },
+            {
+              "airline": "Southwest Airlines",
+              "n": 319,
+              "positive_rate": 0.219435736677116,
+              "macro_f1": 0.9227135069654755,
+              "accuracy": 0.9498432601880877,
+              "brier": 0.041556038876963346,
+              "pr_auc_positive": 0.9431300433563476,
+              "pr_auc_negative": 0.9883930211807962
+            },
+            {
+              "airline": "Delta Air Lines",
+              "n": 610,
+              "positive_rate": 0.20655737704918034,
+              "macro_f1": 0.9230772575672586,
+              "accuracy": 0.9524590163934427,
+              "brier": 0.039575910846584385,
+              "pr_auc_positive": 0.9362364906840205,
+              "pr_auc_negative": 0.9882579790936986
+            },
+            {
+              "airline": "Allegiant Air",
+              "n": 271,
+              "positive_rate": 0.07011070110701106,
+              "macro_f1": 0.9274819373829275,
+              "accuracy": 0.981549815498155,
+              "brier": 0.014142155614656956,
+              "pr_auc_positive": 0.9710239837561814,
+              "pr_auc_negative": 0.9998288730791657
+            },
+            {
+              "airline": "Lufthansa",
+              "n": 513,
+              "positive_rate": 0.15204678362573099,
+              "macro_f1": 0.927802673975038,
+              "accuracy": 0.9629629629629629,
+              "brier": 0.02878314787082695,
+              "pr_auc_positive": 0.9447312910795662,
+              "pr_auc_negative": 0.9971756134660724
+            },
+            {
+              "airline": "British Airways",
+              "n": 406,
+              "positive_rate": 0.2561576354679803,
+              "macro_f1": 0.9293466223698782,
+              "accuracy": 0.9458128078817734,
+              "brier": 0.03983356464677934,
+              "pr_auc_positive": 0.970982776675847,
+              "pr_auc_negative": 0.9957777586884107
+            },
+            {
+              "airline": "Malaysia Airlines",
+              "n": 162,
+              "positive_rate": 0.2839506172839506,
+              "macro_f1": 0.9302892660769781,
+              "accuracy": 0.9444444444444444,
+              "brier": 0.043834588447906414,
+              "pr_auc_positive": 0.9526388960145411,
+              "pr_auc_negative": 0.9846602419428274
+            },
+            {
+              "airline": "Austrian Airlines",
+              "n": 119,
+              "positive_rate": 0.20168067226890757,
+              "macro_f1": 0.9314910765687967,
+              "accuracy": 0.957983193277311,
+              "brier": 0.03426195162530691,
+              "pr_auc_positive": 0.9571280264979554,
+              "pr_auc_negative": 0.9951516410320804
+            },
+            {
+              "airline": "Ryanair",
+              "n": 224,
+              "positive_rate": 0.27232142857142855,
+              "macro_f1": 0.9324147641556875,
+              "accuracy": 0.9464285714285714,
+              "brier": 0.0402614062442057,
+              "pr_auc_positive": 0.9145103677496722,
+              "pr_auc_negative": 0.9942849237061755
+            },
+            {
+              "airline": "Philippine Airlines",
+              "n": 163,
+              "positive_rate": 0.12883435582822086,
+              "macro_f1": 0.933026542854795,
+              "accuracy": 0.9693251533742331,
+              "brier": 0.024526636526869722,
+              "pr_auc_positive": 0.9314827000198518,
+              "pr_auc_negative": 0.9987746552057721
+            },
+            {
+              "airline": "Qantas",
+              "n": 255,
+              "positive_rate": 0.23921568627450981,
+              "macro_f1": 0.9346153846153846,
+              "accuracy": 0.9529411764705882,
+              "brier": 0.041001010543912864,
+              "pr_auc_positive": 0.9534447253790981,
+              "pr_auc_negative": 0.9785882129085881
+            },
+            {
+              "airline": "Alaska Airlines",
+              "n": 159,
+              "positive_rate": 0.20754716981132076,
+              "macro_f1": 0.9383720930232557,
+              "accuracy": 0.9622641509433962,
+              "brier": 0.03189993225851627,
+              "pr_auc_positive": 0.9614333167958926,
+              "pr_auc_negative": 0.9956529664691915
+            },
+            {
+              "airline": "Etihad Airways",
+              "n": 149,
+              "positive_rate": 0.16778523489932887,
+              "macro_f1": 0.9389394311941643,
+              "accuracy": 0.9664429530201343,
+              "brier": 0.024291995457279638,
+              "pr_auc_positive": 0.9538220528264008,
+              "pr_auc_negative": 0.9899128941229771
+            },
+            {
+              "airline": "United Airlines",
+              "n": 782,
+              "positive_rate": 0.15728900255754474,
+              "macro_f1": 0.9390971423943079,
+              "accuracy": 0.9680306905370843,
+              "brier": 0.02789858894375309,
+              "pr_auc_positive": 0.9529060502429171,
+              "pr_auc_negative": 0.9962850674348585
+            },
+            {
+              "airline": "Turkish Airlines",
+              "n": 348,
+              "positive_rate": 0.1839080459770115,
+              "macro_f1": 0.9418546365914787,
+              "accuracy": 0.9655172413793104,
+              "brier": 0.028170499070024547,
+              "pr_auc_positive": 0.9502999562291155,
+              "pr_auc_negative": 0.9892916554439808
+            },
+            {
+              "airline": "AirAsia",
+              "n": 144,
+              "positive_rate": 0.1597222222222222,
+              "macro_f1": 0.9463487332339791,
+              "accuracy": 0.9722222222222222,
+              "brier": 0.025283628218795984,
+              "pr_auc_positive": 0.9229019696135822,
+              "pr_auc_negative": 0.9913579918985217
+            },
+            {
+              "airline": "Swoop",
+              "n": 203,
+              "positive_rate": 0.10837438423645321,
+              "macro_f1": 0.9468864468864469,
+              "accuracy": 0.9802955665024631,
+              "brier": 0.01476364881672693,
+              "pr_auc_positive": 0.9574107586402667,
+              "pr_auc_negative": 0.9984283640595097
+            },
+            {
+              "airline": "SAS",
+              "n": 135,
+              "positive_rate": 0.13333333333333333,
+              "macro_f1": 0.9482163406214039,
+              "accuracy": 0.9777777777777777,
+              "brier": 0.019702956593138535,
+              "pr_auc_positive": 0.9455527374023133,
+              "pr_auc_negative": 0.9669345554153475
+            },
+            {
+              "airline": "Frontier Airlines",
+              "n": 1258,
+              "positive_rate": 0.023052464228934817,
+              "macro_f1": 0.9487785016286645,
+              "accuracy": 0.9952305246422893,
+              "brier": 0.0052612873234825245,
+              "pr_auc_positive": 0.8723572265254331,
+              "pr_auc_negative": 0.9982643372949108
+            },
+            {
+              "airline": "JetBlue Airways",
+              "n": 419,
+              "positive_rate": 0.07875894988066826,
+              "macro_f1": 0.9492490310077519,
+              "accuracy": 0.9856801909307876,
+              "brier": 0.013265331484999667,
+              "pr_auc_positive": 0.8945794537337503,
+              "pr_auc_negative": 0.9957434714825693
+            },
+            {
+              "airline": "Air France",
+              "n": 196,
+              "positive_rate": 0.3520408163265306,
+              "macro_f1": 0.9498393380157534,
+              "accuracy": 0.9540816326530612,
+              "brier": 0.03706453363717358,
+              "pr_auc_positive": 0.9839371021191324,
+              "pr_auc_negative": 0.9911723518852356
+            },
+            {
+              "airline": "Air Canada",
+              "n": 636,
+              "positive_rate": 0.1069182389937107,
+              "macro_f1": 0.9499514728641503,
+              "accuracy": 0.9811320754716981,
+              "brier": 0.014508926891680412,
+              "pr_auc_positive": 0.9457588225833548,
+              "pr_auc_negative": 0.9947367091747435
+            },
+            {
+              "airline": "American Airlines",
+              "n": 962,
+              "positive_rate": 0.09563409563409564,
+              "macro_f1": 0.9519240379810094,
+              "accuracy": 0.9833679833679834,
+              "brier": 0.014988929193259594,
+              "pr_auc_positive": 0.9582318963258746,
+              "pr_auc_negative": 0.9989362319196288
+            },
+            {
+              "airline": "Wizz",
+              "n": 338,
+              "positive_rate": 0.12130177514792899,
+              "macro_f1": 0.9519291330583717,
+              "accuracy": 0.9792899408284024,
+              "brier": 0.015256945298900456,
+              "pr_auc_positive": 0.9717613605454489,
+              "pr_auc_negative": 0.9979441850463069
+            },
+            {
+              "airline": "easyJet",
+              "n": 151,
+              "positive_rate": 0.2119205298013245,
+              "macro_f1": 0.9603466386554622,
+              "accuracy": 0.9735099337748344,
+              "brier": 0.020328217537638138,
+              "pr_auc_positive": 0.9299183387248598,
+              "pr_auc_negative": 0.9976259696887043
+            },
+            {
+              "airline": "WestJet",
+              "n": 279,
+              "positive_rate": 0.13261648745519714,
+              "macro_f1": 0.9623349623349624,
+              "accuracy": 0.982078853046595,
+              "brier": 0.014135015065330613,
+              "pr_auc_positive": 0.9842254018724603,
+              "pr_auc_negative": 0.9993526867735548
+            },
+            {
+              "airline": "KLM",
+              "n": 250,
+              "positive_rate": 0.22,
+              "macro_f1": 0.965034965034965,
+              "accuracy": 0.976,
+              "brier": 0.019287591942074443,
+              "pr_auc_positive": 0.9791130061806753,
+              "pr_auc_negative": 0.9958799082816436
+            },
+            {
+              "airline": "Flair Airlines",
+              "n": 419,
+              "positive_rate": 0.10023866348448687,
+              "macro_f1": 0.9650606227381131,
+              "accuracy": 0.9880668257756563,
+              "brier": 0.009145383576700339,
+              "pr_auc_positive": 0.990564824963802,
+              "pr_auc_negative": 0.9998661794354646
+            },
+            {
+              "airline": "LOT Polish Airlines",
+              "n": 108,
+              "positive_rate": 0.17592592592592593,
+              "macro_f1": 0.9680662329982259,
+              "accuracy": 0.9814814814814815,
+              "brier": 0.013781370470403601,
+              "pr_auc_positive": 0.9786184210526314,
+              "pr_auc_negative": 0.9982576397239146
+            },
+            {
+              "airline": "Aer Lingus",
+              "n": 163,
+              "positive_rate": 0.15337423312883436,
+              "macro_f1": 0.9763768115942029,
+              "accuracy": 0.9877300613496932,
+              "brier": 0.012947860310044895,
+              "pr_auc_positive": 0.9912160919540232,
+              "pr_auc_negative": 0.9996871363492339
+            },
+            {
+              "airline": "Virgin Australia",
+              "n": 103,
+              "positive_rate": 0.4563106796116505,
+              "macro_f1": 0.9804924242424242,
+              "accuracy": 0.9805825242718447,
+              "brier": 0.017092537662837904,
+              "pr_auc_positive": 0.9897065311204044,
+              "pr_auc_negative": 0.9953374931053506
+            }
+          ],
+          "cabin": [
+            {
+              "cabin": "business",
+              "n": 1439,
+              "positive_rate": 0.4079221681723419,
+              "macro_f1": 0.9263073864321003,
+              "accuracy": 0.9291174426685198,
+              "brier": 0.055355211597088685,
+              "pr_auc_positive": 0.9674768048298581,
+              "pr_auc_negative": 0.975773558284703
+            },
+            {
+              "cabin": "premium-economy",
+              "n": 673,
+              "positive_rate": 0.1961367013372957,
+              "macro_f1": 0.9387427883268918,
+              "accuracy": 0.9613670133729569,
+              "brier": 0.03040619714440835,
+              "pr_auc_positive": 0.9716443482978928,
+              "pr_auc_negative": 0.9979394612971759
+            },
+            {
+              "cabin": "economy",
+              "n": 12965,
+              "positive_rate": 0.14893945237177014,
+              "macro_f1": 0.9412863213944365,
+              "accuracy": 0.9706903200925568,
+              "brier": 0.023962051240010652,
+              "pr_auc_positive": 0.9497626794106006,
+              "pr_auc_negative": 0.9957980364669909
+            },
+            {
+              "cabin": "first",
+              "n": 268,
+              "positive_rate": 0.3694029850746269,
+              "macro_f1": 0.9592333434742926,
+              "accuracy": 0.9626865671641791,
+              "brier": 0.033293971149796264,
+              "pr_auc_positive": 0.9794766906183349,
+              "pr_auc_negative": 0.9737621835571686
+            }
+          ],
+          "year": [
+            {
+              "year": "2022",
+              "n": 7877,
+              "positive_rate": 0.1665608734289704,
+              "macro_f1": 0.9405230705993588,
+              "accuracy": 0.9675003173797131,
+              "brier": 0.026368092236218485,
+              "pr_auc_positive": 0.9478242193779791,
+              "pr_auc_negative": 0.9953111451060566
+            },
+            {
+              "year": "2023",
+              "n": 7468,
+              "positive_rate": 0.19242099625066952,
+              "macro_f1": 0.942889166893851,
+              "accuracy": 0.964916979110873,
+              "brier": 0.028388971105595594,
+              "pr_auc_positive": 0.9628525978958439,
+              "pr_auc_negative": 0.9939939792342354
+            }
+          ],
+          "language": [
+            {
+              "language": "en",
+              "n": 15325,
+              "positive_rate": 0.1792495921696574,
+              "macro_f1": 0.9417626530574037,
+              "accuracy": 0.9661990212071778,
+              "brier": 0.02738580956737582,
+              "pr_auc_positive": 0.9555408997070675,
+              "pr_auc_negative": 0.9946835696390046
+            }
+          ],
+          "english": [
+            {
+              "english": "en",
+              "n": 15325,
+              "positive_rate": 0.1792495921696574,
+              "macro_f1": 0.9417626530574037,
+              "accuracy": 0.9661990212071778,
+              "brier": 0.02738580956737582,
+              "pr_auc_positive": 0.9555408997070675,
+              "pr_auc_negative": 0.9946835696390046
+            }
+          ]
+        },
+        "minus_baseline_ci95": {
+          "macro_f1": [
+            -0.0023470216110738876,
+            0.006460109763634128
+          ],
+          "pr_auc_positive": [
+            -0.001587754418213666,
+            0.008844493634556734
+          ],
+          "pr_auc_negative": [
+            -0.0007933847600530952,
+            0.0017199495988876512
+          ]
+        },
+        "aspects": {
+          "seat_comfort": {
+            "n": 14119,
+            "mae": 0.7267679714077516,
+            "within_1": 0.7572066010340676,
+            "mae_train_mean": 1.369835762383425
+          },
+          "cabin_staff": {
+            "n": 13976,
+            "mae": 0.820112897342249,
+            "within_1": 0.7083571837435604,
+            "mae_train_mean": 1.5285148519926717
+          },
+          "food": {
+            "n": 10453,
+            "mae": 0.6942720530900524,
+            "within_1": 0.77594948818521,
+            "mae_train_mean": 1.4500545440947001
+          },
+          "entertainment": {
+            "n": 8913,
+            "mae": 0.7661965747453623,
+            "within_1": 0.7284864804218557,
+            "mae_train_mean": 1.448447604744393
+          },
+          "ground_service": {
+            "n": 14768,
+            "mae": 0.521198834913136,
+            "within_1": 0.8532638136511376,
+            "mae_train_mean": 1.5164786611443124
+          },
+          "value": {
+            "n": 15343,
+            "mae": 0.5044969222788502,
+            "within_1": 0.8784461969627844,
+            "mae_train_mean": 1.6028751863350579
+          }
+        }
+      },
+      "val": {
+        "n": 15342,
+        "positive_rate": 0.22480771737713467,
+        "macro_f1": 0.9393127891315226,
+        "accuracy": 0.9582844479207404,
+        "brier": 0.035097982576331115,
+        "pr_auc_positive": 0.9514320481860846,
+        "pr_auc_negative": 0.9923460185046264,
+        "aspects": {
+          "seat_comfort": {
+            "n": 13116,
+            "mae": 0.7398725640722875,
+            "within_1": 0.7523635254650808,
+            "mae_train_mean": 1.365666981956685
+          },
+          "cabin_staff": {
+            "n": 13070,
+            "mae": 0.8007286765416707,
+            "within_1": 0.7154552410099464,
+            "mae_train_mean": 1.5377404050558483
+          },
+          "food": {
+            "n": 9124,
+            "mae": 0.7139370906175306,
+            "within_1": 0.7655633494081543,
+            "mae_train_mean": 1.443567596341109
+          },
+          "entertainment": {
+            "n": 7558,
+            "mae": 0.8056737160707914,
+            "within_1": 0.7126223868748346,
+            "mae_train_mean": 1.439753461599024
+          },
+          "ground_service": {
+            "n": 13711,
+            "mae": 0.5692739115790078,
+            "within_1": 0.8393260885420465,
+            "mae_train_mean": 1.5370094951043327
+          },
+          "value": {
+            "n": 15341,
+            "mae": 0.5317734554191431,
+            "within_1": 0.8719770549507855,
+            "mae_train_mean": 1.6047166291433048
+          }
+        }
+      }
+    }
+  },
+  "onnx_int8": {
+    "temperature": 1.5837192226718888,
+    "file_mb": 135.119629,
+    "splits": {
+      "external": {
+        "n": 2481,
+        "positive_rate": 0.343409915356711,
+        "macro_f1": 0.9242645025185952,
+        "accuracy": 0.9330914953647723,
+        "brier": 0.05089484474678057,
+        "pr_auc_positive": 0.9602574728892457,
+        "pr_auc_negative": 0.9873710602883945,
+        "ci95": {
+          "macro_f1": [
+            0.9133654983364472,
+            0.9349408861880162
+          ],
+          "pr_auc_positive": [
+            0.9479052230231115,
+            0.9713575863278937
+          ],
+          "pr_auc_negative": [
+            0.9820170034319036,
+            0.9914668030359395
+          ]
+        },
+        "ece": 0.02472007149193813,
+        "reliability": [
+          {
+            "bin": 0,
+            "n": 1543,
+            "mean_predicted": 0.02704939408751708,
+            "observed": 0.028515878159429683
+          },
+          {
+            "bin": 1,
+            "n": 65,
+            "mean_predicted": 0.13874209465888832,
+            "observed": 0.27692307692307694
+          },
+          {
+            "bin": 2,
+            "n": 35,
+            "mean_predicted": 0.2472884897674833,
+            "observed": 0.45714285714285713
+          },
+          {
+            "bin": 3,
+            "n": 29,
+            "mean_predicted": 0.3400932478493658,
+            "observed": 0.7586206896551724
+          },
+          {
+            "bin": 4,
+            "n": 27,
+            "mean_predicted": 0.449069912786837,
+            "observed": 0.6666666666666666
+          },
+          {
+            "bin": 5,
+            "n": 31,
+            "mean_predicted": 0.5446576072323707,
+            "observed": 0.7741935483870968
+          },
+          {
+            "bin": 6,
+            "n": 29,
+            "mean_predicted": 0.6628267086785415,
+            "observed": 0.7931034482758621
+          },
+          {
+            "bin": 7,
+            "n": 39,
+            "mean_predicted": 0.7538350102228996,
+            "observed": 0.8461538461538461
+          },
+          {
+            "bin": 8,
+            "n": 80,
+            "mean_predicted": 0.8561882339417934,
+            "observed": 0.8
+          },
+          {
+            "bin": 9,
+            "n": 603,
+            "mean_predicted": 0.9689228778850182,
+            "observed": 0.978441127694859
+          }
+        ],
+        "slices": {
+          "airline": [
+            {
+              "airline": "Turkish Airlines",
+              "n": 306,
+              "positive_rate": 0.9215686274509803,
+              "macro_f1": 0.7071770334928229,
+              "accuracy": 0.8464052287581699,
+              "brier": 0.10661995152046258,
+              "pr_auc_positive": 0.999549098494636,
+              "pr_auc_negative": 0.9620941558441558
+            },
+            {
+              "airline": "American Airlines",
+              "n": 118,
+              "positive_rate": 0.1694915254237288,
+              "macro_f1": 0.9519217710172485,
+              "accuracy": 0.9745762711864406,
+              "brier": 0.02105128263590181,
+              "pr_auc_positive": 0.9720182809966094,
+              "pr_auc_negative": 0.998150615551656
+            }
+          ],
+          "cabin": [
+            {
+              "cabin": "economy",
+              "n": 1936,
+              "positive_rate": 0.28615702479338845,
+              "macro_f1": 0.9143655628606471,
+              "accuracy": 0.9318181818181818,
+              "brier": 0.05021130128867174,
+              "pr_auc_positive": 0.9458890257040656,
+              "pr_auc_negative": 0.9895720188628863
+            },
+            {
+              "cabin": "business",
+              "n": 327,
+              "positive_rate": 0.6483180428134556,
+              "macro_f1": 0.9194208155500576,
+              "accuracy": 0.9235474006116208,
+              "brier": 0.06184388367458607,
+              "pr_auc_positive": 0.9915205484649652,
+              "pr_auc_negative": 0.9531877963563443
+            },
+            {
+              "cabin": "premium-economy",
+              "n": 164,
+              "positive_rate": 0.3719512195121951,
+              "macro_f1": 0.9541661676049027,
+              "accuracy": 0.9573170731707317,
+              "brier": 0.03893166959629362,
+              "pr_auc_positive": 0.9720883507518765,
+              "pr_auc_negative": 0.9924289320037362
+            }
+          ],
+          "year": [
+            {
+              "year": "2021",
+              "n": 113,
+              "positive_rate": 0.46017699115044247,
+              "macro_f1": 0.8836435643564357,
+              "accuracy": 0.8849557522123894,
+              "brier": 0.08959242252660927,
+              "pr_auc_positive": 0.9388656301592486,
+              "pr_auc_negative": 0.9662646286213503
+            },
+            {
+              "year": "2024",
+              "n": 194,
+              "positive_rate": 0.5051546391752577,
+              "macro_f1": 0.8858212948100589,
+              "accuracy": 0.8865979381443299,
+              "brier": 0.09064896037094429,
+              "pr_auc_positive": 0.975570715755339,
+              "pr_auc_negative": 0.9553666048734824
+            },
+            {
+              "year": "2023",
+              "n": 485,
+              "positive_rate": 0.41237113402061853,
+              "macro_f1": 0.896995494823792,
+              "accuracy": 0.9030927835051547,
+              "brier": 0.06806037895753839,
+              "pr_auc_positive": 0.9716004981997877,
+              "pr_auc_negative": 0.9849676314784954
+            },
+            {
+              "year": "2020",
+              "n": 263,
+              "positive_rate": 0.2661596958174905,
+              "macro_f1": 0.9144617268361743,
+              "accuracy": 0.935361216730038,
+              "brier": 0.04912843216475233,
+              "pr_auc_positive": 0.9209291482339372,
+              "pr_auc_negative": 0.9925361665748498
+            },
+            {
+              "year": "2022",
+              "n": 238,
+              "positive_rate": 0.25210084033613445,
+              "macro_f1": 0.9254727207033602,
+              "accuracy": 0.9453781512605042,
+              "brier": 0.04410969529046529,
+              "pr_auc_positive": 0.9589293968710082,
+              "pr_auc_negative": 0.9881959462548423
+            },
+            {
+              "year": "2026",
+              "n": 414,
+              "positive_rate": 0.3864734299516908,
+              "macro_f1": 0.9319124571331112,
+              "accuracy": 0.9347826086956522,
+              "brier": 0.050464550842494155,
+              "pr_auc_positive": 0.9634970259350228,
+              "pr_auc_negative": 0.9875907097621051
+            },
+            {
+              "year": "2019",
+              "n": 511,
+              "positive_rate": 0.23874755381604695,
+              "macro_f1": 0.949814491488433,
+              "accuracy": 0.9647749510763209,
+              "brier": 0.028116225074861778,
+              "pr_auc_positive": 0.9777750919747961,
+              "pr_auc_negative": 0.9966171643337993
+            },
+            {
+              "year": "2025",
+              "n": 263,
+              "positive_rate": 0.34220532319391633,
+              "macro_f1": 0.9618920354837152,
+              "accuracy": 0.9657794676806084,
+              "brier": 0.02613073674668783,
+              "pr_auc_positive": 0.9733081080214602,
+              "pr_auc_negative": 0.994639788368324
+            }
+          ],
+          "language": [
+            {
+              "language": "en",
+              "n": 2282,
+              "positive_rate": 0.29491673970201576,
+              "macro_f1": 0.9375642348675806,
+              "accuracy": 0.948729184925504,
+              "brier": 0.04090235645958855,
+              "pr_auc_positive": 0.9591729338041391,
+              "pr_auc_negative": 0.9895302797199226
+            }
+          ],
+          "english": [
+            {
+              "english": "non-en",
+              "n": 199,
+              "positive_rate": 0.8994974874371859,
+              "macro_f1": 0.6202437979514741,
+              "accuracy": 0.7537688442211056,
+              "brier": 0.1654820722411132,
+              "pr_auc_positive": 0.9819762687067803,
+              "pr_auc_negative": 0.6538805144343589
+            },
+            {
+              "english": "en",
+              "n": 2282,
+              "positive_rate": 0.29491673970201576,
+              "macro_f1": 0.9375642348675806,
+              "accuracy": 0.948729184925504,
+              "brier": 0.04090235645958855,
+              "pr_auc_positive": 0.9591729338041391,
+              "pr_auc_negative": 0.9895302797199226
+            }
+          ]
+        },
+        "minus_baseline_ci95": {
+          "macro_f1": [
+            -0.007018482165214129,
+            0.01643917487533512
+          ],
+          "pr_auc_positive": [
+            -0.006548024851131595,
+            0.013464024252062516
+          ],
+          "pr_auc_negative": [
+            -0.0016685995426713256,
+            0.005463392670559502
+          ]
+        }
+      },
+      "test": {
+        "n": 15345,
+        "positive_rate": 0.1791463017269469,
+        "macro_f1": 0.9418890703683527,
+        "accuracy": 0.9665037471489084,
+        "brier": 0.02691273240076724,
+        "pr_auc_positive": 0.9580445046123494,
+        "pr_auc_negative": 0.9948985681505313,
+        "ci95": {
+          "macro_f1": [
+            0.9369585838010366,
+            0.9464513544974066
+          ],
+          "pr_auc_positive": [
+            0.952195185258684,
+            0.9634847444098794
+          ],
+          "pr_auc_negative": [
+            0.9935538441425538,
+            0.996096337747966
+          ]
+        },
+        "ece": 0.011554545479586587,
+        "reliability": [
+          {
+            "bin": 0,
+            "n": 12205,
+            "mean_predicted": 0.02260168592709955,
+            "observed": 0.014420319541171652
+          },
+          {
+            "bin": 1,
+            "n": 292,
+            "mean_predicted": 0.13839413350677654,
+            "observed": 0.2054794520547945
+          },
+          {
+            "bin": 2,
+            "n": 99,
+            "mean_predicted": 0.24519753275495587,
+            "observed": 0.3333333333333333
+          },
+          {
+            "bin": 3,
+            "n": 73,
+            "mean_predicted": 0.34356387306566105,
+            "observed": 0.3972602739726027
+          },
+          {
+            "bin": 4,
+            "n": 67,
+            "mean_predicted": 0.44602000891272703,
+            "observed": 0.43283582089552236
+          },
+          {
+            "bin": 5,
+            "n": 55,
+            "mean_predicted": 0.5462780291383916,
+            "observed": 0.5272727272727272
+          },
+          {
+            "bin": 6,
+            "n": 66,
+            "mean_predicted": 0.6532792981826898,
+            "observed": 0.5454545454545454
+          },
+          {
+            "bin": 7,
+            "n": 67,
+            "mean_predicted": 0.7493041148826257,
+            "observed": 0.6567164179104478
+          },
+          {
+            "bin": 8,
+            "n": 132,
+            "mean_predicted": 0.8578849480007634,
+            "observed": 0.6515151515151515
+          },
+          {
+            "bin": 9,
+            "n": 2289,
+            "mean_predicted": 0.9741054933995021,
+            "observed": 0.9729139362166885
+          }
+        ],
+        "slices": {
+          "airline": [
+            {
+              "airline": "Jetstar",
+              "n": 156,
+              "positive_rate": 0.04487179487179487,
+              "macro_f1": 0.803844081192743,
+              "accuracy": 0.9551282051282052,
+              "brier": 0.03658972495176748,
+              "pr_auc_positive": 0.857142857142857,
+              "pr_auc_negative": 0.999503449486201
+            },
+            {
+              "airline": "Emirates",
+              "n": 206,
+              "positive_rate": 0.32524271844660196,
+              "macro_f1": 0.8589041095890411,
+              "accuracy": 0.883495145631068,
+              "brier": 0.09219603696711931,
+              "pr_auc_positive": 0.9179485912257,
+              "pr_auc_negative": 0.9761526158704774
+            },
+            {
+              "airline": "TAP Portugal",
+              "n": 292,
+              "positive_rate": 0.1815068493150685,
+              "macro_f1": 0.8672727272727273,
+              "accuracy": 0.9246575342465754,
+              "brier": 0.05731483606128962,
+              "pr_auc_positive": 0.8629465409600634,
+              "pr_auc_negative": 0.9885585506198254
+            },
+            {
+              "airline": "VietJet Air",
+              "n": 165,
+              "positive_rate": 0.08484848484848485,
+              "macro_f1": 0.8831610253505169,
+              "accuracy": 0.9696969696969697,
+              "brier": 0.022661643210095714,
+              "pr_auc_positive": 0.9276634896382794,
+              "pr_auc_negative": 0.9993110155725575
+            },
+            {
+              "airline": "Qatar Airways",
+              "n": 392,
+              "positive_rate": 0.6428571428571429,
+              "macro_f1": 0.8853992649515536,
+              "accuracy": 0.8928571428571429,
+              "brier": 0.08409182051540057,
+              "pr_auc_positive": 0.979221951596505,
+              "pr_auc_negative": 0.9093358224945602
+            },
+            {
+              "airline": "Thai Airways",
+              "n": 113,
+              "positive_rate": 0.40707964601769914,
+              "macro_f1": 0.8892156862745098,
+              "accuracy": 0.8938053097345132,
+              "brier": 0.08111583030493806,
+              "pr_auc_positive": 0.9569421055112028,
+              "pr_auc_negative": 0.9801919562776146
+            },
+            {
+              "airline": "Air New Zealand",
+              "n": 111,
+              "positive_rate": 0.22522522522522523,
+              "macro_f1": 0.9024482109227872,
+              "accuracy": 0.9369369369369369,
+              "brier": 0.050249824295942554,
+              "pr_auc_positive": 0.9497574840297971,
+              "pr_auc_negative": 0.9943432988698322
+            },
+            {
+              "airline": "Aegean Airlines",
+              "n": 100,
+              "positive_rate": 0.29,
+              "macro_f1": 0.9047619047619048,
+              "accuracy": 0.92,
+              "brier": 0.061043457010082375,
+              "pr_auc_positive": 0.9609481345987554,
+              "pr_auc_negative": 0.9781633666203153
+            },
+            {
+              "airline": "Avianca",
+              "n": 244,
+              "positive_rate": 0.03278688524590164,
+              "macro_f1": 0.9085799925065567,
+              "accuracy": 0.9877049180327869,
+              "brier": 0.012922166755144831,
+              "pr_auc_positive": 0.8888888888888888,
+              "pr_auc_negative": 0.9996689389580106
+            },
+            {
+              "airline": "Southwest Airlines",
+              "n": 319,
+              "positive_rate": 0.219435736677116,
+              "macro_f1": 0.9120404411764707,
+              "accuracy": 0.9435736677115988,
+              "brier": 0.040380941894333645,
+              "pr_auc_positive": 0.944584816186079,
+              "pr_auc_negative": 0.9874670151615562
+            },
+            {
+              "airline": "Singapore Airlines",
+              "n": 198,
+              "positive_rate": 0.5252525252525253,
+              "macro_f1": 0.9138755980861244,
+              "accuracy": 0.9141414141414141,
+              "brier": 0.06387861301693516,
+              "pr_auc_positive": 0.9798001350572705,
+              "pr_auc_negative": 0.9664247860184162
+            },
+            {
+              "airline": "Etihad Airways",
+              "n": 149,
+              "positive_rate": 0.16778523489932887,
+              "macro_f1": 0.9145152036718301,
+              "accuracy": 0.9530201342281879,
+              "brier": 0.03408877291573336,
+              "pr_auc_positive": 0.9472336123147218,
+              "pr_auc_negative": 0.989592078571109
+            },
+            {
+              "airline": "Spirit Airlines",
+              "n": 1016,
+              "positive_rate": 0.05610236220472441,
+              "macro_f1": 0.9161451632479669,
+              "accuracy": 0.9832677165354331,
+              "brier": 0.013476047449490044,
+              "pr_auc_positive": 0.8752568014452095,
+              "pr_auc_negative": 0.9921262925591567
+            },
+            {
+              "airline": "Delta Air Lines",
+              "n": 610,
+              "positive_rate": 0.20655737704918034,
+              "macro_f1": 0.9177722408477591,
+              "accuracy": 0.9491803278688524,
+              "brier": 0.042299302954009174,
+              "pr_auc_positive": 0.9323011269936864,
+              "pr_auc_negative": 0.9871970483260462
+            },
+            {
+              "airline": "Swiss International Air Lines",
+              "n": 164,
+              "positive_rate": 0.1951219512195122,
+              "macro_f1": 0.918407960199005,
+              "accuracy": 0.9512195121951219,
+              "brier": 0.04610766296306247,
+              "pr_auc_positive": 0.9047818565553306,
+              "pr_auc_negative": 0.9862264876047249
+            },
+            {
+              "airline": "JetBlue Airways",
+              "n": 419,
+              "positive_rate": 0.07875894988066826,
+              "macro_f1": 0.9204380024052154,
+              "accuracy": 0.9785202863961814,
+              "brier": 0.01664447051990083,
+              "pr_auc_positive": 0.9077634005977198,
+              "pr_auc_negative": 0.9961669576986999
+            },
+            {
+              "airline": "Air India",
+              "n": 329,
+              "positive_rate": 0.20972644376899696,
+              "macro_f1": 0.9233100233100233,
+              "accuracy": 0.9513677811550152,
+              "brier": 0.04209354465878801,
+              "pr_auc_positive": 0.9314578128141429,
+              "pr_auc_negative": 0.9919319616001223
+            },
+            {
+              "airline": "Qantas",
+              "n": 255,
+              "positive_rate": 0.23921568627450981,
+              "macro_f1": 0.9245817137062701,
+              "accuracy": 0.9450980392156862,
+              "brier": 0.044279054318330166,
+              "pr_auc_positive": 0.9450869587193004,
+              "pr_auc_negative": 0.9821257502408345
+            },
+            {
+              "airline": "Ryanair",
+              "n": 224,
+              "positive_rate": 0.27232142857142855,
+              "macro_f1": 0.9256213123547292,
+              "accuracy": 0.9419642857142857,
+              "brier": 0.0397057978830247,
+              "pr_auc_positive": 0.9226295112849807,
+              "pr_auc_negative": 0.9948477485797975
+            },
+            {
+              "airline": "Alaska Airlines",
+              "n": 159,
+              "positive_rate": 0.20754716981132076,
+              "macro_f1": 0.9290042737768706,
+              "accuracy": 0.9559748427672956,
+              "brier": 0.03249626051236096,
+              "pr_auc_positive": 0.9599132399641297,
+              "pr_auc_negative": 0.9960151557842873
+            },
+            {
+              "airline": "Austrian Airlines",
+              "n": 119,
+              "positive_rate": 0.20168067226890757,
+              "macro_f1": 0.9314910765687967,
+              "accuracy": 0.957983193277311,
+              "brier": 0.034062355593075126,
+              "pr_auc_positive": 0.9547615626710453,
+              "pr_auc_negative": 0.994034186763453
+            },
+            {
+              "airline": "United Airlines",
+              "n": 782,
+              "positive_rate": 0.15728900255754474,
+              "macro_f1": 0.9315587452019856,
+              "accuracy": 0.9641943734015346,
+              "brier": 0.026755150430077996,
+              "pr_auc_positive": 0.9522630748878564,
+              "pr_auc_negative": 0.9964688656162857
+            },
+            {
+              "airline": "Frontier Airlines",
+              "n": 1258,
+              "positive_rate": 0.023052464228934817,
+              "macro_f1": 0.9317046688382193,
+              "accuracy": 0.9936406995230525,
+              "brier": 0.005131678205408251,
+              "pr_auc_positive": 0.9157279279142586,
+              "pr_auc_negative": 0.9982674200725632
+            },
+            {
+              "airline": "SAS",
+              "n": 135,
+              "positive_rate": 0.13333333333333333,
+              "macro_f1": 0.9327018943170489,
+              "accuracy": 0.9703703703703703,
+              "brier": 0.018514212698883453,
+              "pr_auc_positive": 0.9427912039390253,
+              "pr_auc_negative": 0.9668627422188059
+            },
+            {
+              "airline": "Philippine Airlines",
+              "n": 163,
+              "positive_rate": 0.12883435582822086,
+              "macro_f1": 0.9355476472914195,
+              "accuracy": 0.9693251533742331,
+              "brier": 0.02586440215007094,
+              "pr_auc_positive": 0.95631383866678,
+              "pr_auc_negative": 0.9987487778713662
+            },
+            {
+              "airline": "Lufthansa",
+              "n": 513,
+              "positive_rate": 0.15204678362573099,
+              "macro_f1": 0.9382151029748284,
+              "accuracy": 0.9688109161793372,
+              "brier": 0.025993211219977556,
+              "pr_auc_positive": 0.9478221285835252,
+              "pr_auc_negative": 0.9971204412994297
+            },
+            {
+              "airline": "Malaysia Airlines",
+              "n": 162,
+              "positive_rate": 0.2839506172839506,
+              "macro_f1": 0.9384615384615385,
+              "accuracy": 0.9506172839506173,
+              "brier": 0.04127698275836407,
+              "pr_auc_positive": 0.947075329039852,
+              "pr_auc_negative": 0.986428352868243
+            },
+            {
+              "airline": "easyJet",
+              "n": 151,
+              "positive_rate": 0.2119205298013245,
+              "macro_f1": 0.9405199579831933,
+              "accuracy": 0.9602649006622517,
+              "brier": 0.030542808797631094,
+              "pr_auc_positive": 0.9493074490936741,
+              "pr_auc_negative": 0.9970269648660087
+            },
+            {
+              "airline": "AirAsia",
+              "n": 144,
+              "positive_rate": 0.1597222222222222,
+              "macro_f1": 0.9463487332339791,
+              "accuracy": 0.9722222222222222,
+              "brier": 0.02600988062848026,
+              "pr_auc_positive": 0.9242582686455107,
+              "pr_auc_negative": 0.9924380284759413
+            },
+            {
+              "airline": "Turkish Airlines",
+              "n": 348,
+              "positive_rate": 0.1839080459770115,
+              "macro_f1": 0.9463677758318739,
+              "accuracy": 0.9683908045977011,
+              "brier": 0.02809531623255945,
+              "pr_auc_positive": 0.9519235998996145,
+              "pr_auc_negative": 0.990192789772678
+            },
+            {
+              "airline": "LOT Polish Airlines",
+              "n": 108,
+              "positive_rate": 0.17592592592592593,
+              "macro_f1": 0.951079571191303,
+              "accuracy": 0.9722222222222222,
+              "brier": 0.018654157371337812,
+              "pr_auc_positive": 0.972376115727916,
+              "pr_auc_negative": 0.99754012662911
+            },
+            {
+              "airline": "British Airways",
+              "n": 406,
+              "positive_rate": 0.2561576354679803,
+              "macro_f1": 0.9513714217271529,
+              "accuracy": 0.9630541871921182,
+              "brier": 0.03221993735966928,
+              "pr_auc_positive": 0.9766014904931514,
+              "pr_auc_negative": 0.9964148662950407
+            },
+            {
+              "airline": "Air Canada",
+              "n": 636,
+              "positive_rate": 0.1069182389937107,
+              "macro_f1": 0.9531949341343806,
+              "accuracy": 0.9827044025157232,
+              "brier": 0.01578907248070418,
+              "pr_auc_positive": 0.9526176309613594,
+              "pr_auc_negative": 0.9956510076808119
+            },
+            {
+              "airline": "Allegiant Air",
+              "n": 271,
+              "positive_rate": 0.07011070110701106,
+              "macro_f1": 0.9541842772612004,
+              "accuracy": 0.988929889298893,
+              "brier": 0.009668525955855113,
+              "pr_auc_positive": 0.9757371377267796,
+              "pr_auc_negative": 0.9998433318851946
+            },
+            {
+              "airline": "Air France",
+              "n": 196,
+              "positive_rate": 0.3520408163265306,
+              "macro_f1": 0.9549632352941176,
+              "accuracy": 0.9591836734693877,
+              "brier": 0.03147789776660939,
+              "pr_auc_positive": 0.9848258008212524,
+              "pr_auc_negative": 0.9917112605161111
+            },
+            {
+              "airline": "Flair Airlines",
+              "n": 419,
+              "positive_rate": 0.10023866348448687,
+              "macro_f1": 0.957591093117409,
+              "accuracy": 0.9856801909307876,
+              "brier": 0.012367663062778521,
+              "pr_auc_positive": 0.9826339889961153,
+              "pr_auc_negative": 0.9997463064213613
+            },
+            {
+              "airline": "Wizz",
+              "n": 338,
+              "positive_rate": 0.12130177514792899,
+              "macro_f1": 0.9583641290958365,
+              "accuracy": 0.9822485207100592,
+              "brier": 0.012080870157297464,
+              "pr_auc_positive": 0.9712954163270521,
+              "pr_auc_negative": 0.9978172890312738
+            },
+            {
+              "airline": "Swoop",
+              "n": 203,
+              "positive_rate": 0.10837438423645321,
+              "macro_f1": 0.9593050451052456,
+              "accuracy": 0.9852216748768473,
+              "brier": 0.014205800874298857,
+              "pr_auc_positive": 0.952869710934227,
+              "pr_auc_negative": 0.9981382576366546
+            },
+            {
+              "airline": "American Airlines",
+              "n": 962,
+              "positive_rate": 0.09563409563409564,
+              "macro_f1": 0.960359195265672,
+              "accuracy": 0.9864864864864865,
+              "brier": 0.011666089552371854,
+              "pr_auc_positive": 0.9646426040296913,
+              "pr_auc_negative": 0.9989250786077404
+            },
+            {
+              "airline": "WestJet",
+              "n": 279,
+              "positive_rate": 0.13261648745519714,
+              "macro_f1": 0.9614906832298137,
+              "accuracy": 0.982078853046595,
+              "brier": 0.012007140908536813,
+              "pr_auc_positive": 0.9823383420944394,
+              "pr_auc_negative": 0.9990881385711949
+            },
+            {
+              "airline": "Aer Lingus",
+              "n": 163,
+              "positive_rate": 0.15337423312883436,
+              "macro_f1": 0.9651336898395722,
+              "accuracy": 0.9815950920245399,
+              "brier": 0.012536704054989543,
+              "pr_auc_positive": 0.9922934472934475,
+              "pr_auc_negative": 0.9997415573554109
+            },
+            {
+              "airline": "KLM",
+              "n": 250,
+              "positive_rate": 0.22,
+              "macro_f1": 0.9706703582909031,
+              "accuracy": 0.98,
+              "brier": 0.017466320559893424,
+              "pr_auc_positive": 0.9765287059564595,
+              "pr_auc_negative": 0.9947905824939757
+            },
+            {
+              "airline": "Virgin Australia",
+              "n": 103,
+              "positive_rate": 0.4563106796116505,
+              "macro_f1": 0.9902323376007587,
+              "accuracy": 0.9902912621359223,
+              "brier": 0.013451114689518729,
+              "pr_auc_positive": 0.9886888056149418,
+              "pr_auc_negative": 0.9953007518796996
+            }
+          ],
+          "cabin": [
+            {
+              "cabin": "business",
+              "n": 1439,
+              "positive_rate": 0.4079221681723419,
+              "macro_f1": 0.9262235259583331,
+              "accuracy": 0.9291174426685198,
+              "brier": 0.05660603721980395,
+              "pr_auc_positive": 0.9702420747316622,
+              "pr_auc_negative": 0.9787524092159057
+            },
+            {
+              "cabin": "premium-economy",
+              "n": 673,
+              "positive_rate": 0.1961367013372957,
+              "macro_f1": 0.9387427883268918,
+              "accuracy": 0.9613670133729569,
+              "brier": 0.0288632128189752,
+              "pr_auc_positive": 0.9744119871866849,
+              "pr_auc_negative": 0.9979935149003265
+            },
+            {
+              "cabin": "economy",
+              "n": 12965,
+              "positive_rate": 0.14893945237177014,
+              "macro_f1": 0.941390562067929,
+              "accuracy": 0.970998843038951,
+              "brier": 0.023428176529338728,
+              "pr_auc_positive": 0.951511532765101,
+              "pr_auc_negative": 0.9956926710242929
+            },
+            {
+              "cabin": "first",
+              "n": 268,
+              "positive_rate": 0.3694029850746269,
+              "macro_f1": 0.9592333434742926,
+              "accuracy": 0.9626865671641791,
+              "brier": 0.031151269404584202,
+              "pr_auc_positive": 0.9835587485013592,
+              "pr_auc_negative": 0.9817235371879669
+            }
+          ],
+          "year": [
+            {
+              "year": "2022",
+              "n": 7877,
+              "positive_rate": 0.1665608734289704,
+              "macro_f1": 0.9413277375820681,
+              "accuracy": 0.9682620286911261,
+              "brier": 0.02569875816030809,
+              "pr_auc_positive": 0.9527285225296355,
+              "pr_auc_negative": 0.9952579351613587
+            },
+            {
+              "year": "2023",
+              "n": 7468,
+              "positive_rate": 0.19242099625066952,
+              "macro_f1": 0.9422653816604196,
+              "accuracy": 0.9646491697911087,
+              "brier": 0.028193192375606125,
+              "pr_auc_positive": 0.963135274639808,
+              "pr_auc_negative": 0.9945075251138051
+            }
+          ],
+          "language": [
+            {
+              "language": "en",
+              "n": 15325,
+              "positive_rate": 0.1792495921696574,
+              "macro_f1": 0.9418387967451552,
+              "accuracy": 0.9664600326264274,
+              "brier": 0.026945991441961255,
+              "pr_auc_positive": 0.9580196798484363,
+              "pr_auc_negative": 0.9948928952578715
+            }
+          ],
+          "english": [
+            {
+              "english": "en",
+              "n": 15325,
+              "positive_rate": 0.1792495921696574,
+              "macro_f1": 0.9418387967451552,
+              "accuracy": 0.9664600326264274,
+              "brier": 0.026945991441961255,
+              "pr_auc_positive": 0.9580196798484363,
+              "pr_auc_negative": 0.9948928952578715
+            }
+          ]
+        },
+        "minus_baseline_ci95": {
+          "macro_f1": [
+            -0.0020238378872321633,
+            0.006546652992334489
+          ],
+          "pr_auc_positive": [
+            0.0021463021256426214,
+            0.010663527426647132
+          ],
+          "pr_auc_negative": [
+            -0.00041405548639030507,
+            0.0018679136889415775
+          ]
+        },
+        "aspects": {
+          "seat_comfort": {
+            "n": 14119,
+            "mae": 0.7851556688473257,
+            "within_1": 0.7205184503151781,
+            "mae_train_mean": 1.369835762383425
+          },
+          "cabin_staff": {
+            "n": 13976,
+            "mae": 0.834799078886483,
+            "within_1": 0.7063537492844877,
+            "mae_train_mean": 1.5285148519926717
+          },
+          "food": {
+            "n": 10453,
+            "mae": 0.7144960430174094,
+            "within_1": 0.771548837654262,
+            "mae_train_mean": 1.4500545440947001
+          },
+          "entertainment": {
+            "n": 8913,
+            "mae": 0.7649499652736933,
+            "within_1": 0.7310669808145406,
+            "mae_train_mean": 1.448447604744393
+          },
+          "ground_service": {
+            "n": 14768,
+            "mae": 0.4909311081499733,
+            "within_1": 0.8538055254604551,
+            "mae_train_mean": 1.5164786611443124
+          },
+          "value": {
+            "n": 15343,
+            "mae": 0.5138191123102895,
+            "within_1": 0.8774033761324382,
+            "mae_train_mean": 1.6028751863350579
+          }
+        }
+      },
+      "val": {
+        "n": 15342,
+        "positive_rate": 0.22480771737713467,
+        "macro_f1": 0.9378931050163568,
+        "accuracy": 0.9575674618693781,
+        "brier": 0.034697312027680303,
+        "pr_auc_positive": 0.9538184077314218,
+        "pr_auc_negative": 0.9923850585453495,
+        "aspects": {
+          "seat_comfort": {
+            "n": 13116,
+            "mae": 0.7899885685224292,
+            "within_1": 0.7154620311070449,
+            "mae_train_mean": 1.365666981956685
+          },
+          "cabin_staff": {
+            "n": 13070,
+            "mae": 0.8182331065868912,
+            "within_1": 0.7101759755164498,
+            "mae_train_mean": 1.5377404050558483
+          },
+          "food": {
+            "n": 9124,
+            "mae": 0.7360077865784339,
+            "within_1": 0.7569048662867164,
+            "mae_train_mean": 1.443567596341109
+          },
+          "entertainment": {
+            "n": 7558,
+            "mae": 0.8060293241479656,
+            "within_1": 0.7181794125430008,
+            "mae_train_mean": 1.439753461599024
+          },
+          "ground_service": {
+            "n": 13711,
+            "mae": 0.5462876921904773,
+            "within_1": 0.8379403398730946,
+            "mae_train_mean": 1.5370094951043327
+          },
+          "value": {
+            "n": 15341,
+            "mae": 0.5448058127315669,
+            "within_1": 0.8686526302066359,
+            "mae_train_mean": 1.6047166291433048
+          }
+        }
+      }
+    }
+  }
+}

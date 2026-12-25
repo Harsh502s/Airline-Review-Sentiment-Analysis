@@ -1,0 +1,1797 @@
+{
+  "sources": {
+    "A": {
+      "rows": 102228,
+      "labelled": 102228,
+      "positive_rate": 0.3831435614508745,
+      "airlines": 77,
+      "median_words": 114.0,
+      "date_min": "2002-05-24 00:00:00",
+      "date_max": "2023-10-22 00:00:00",
+      "cabin_share": {
+        "economy": 0.7877098250968424,
+        "business": 0.13459130570880776,
+        "premium-economy": 0.04350080212857534,
+        "first": 0.021882458817545095,
+        "NaN": 0.012315608248229448
+      },
+      "top_languages": {
+        "en": 0.9993543843174082,
+        "fr": 0.00021520522753061782,
+        "es": 0.00011738466956215518,
+        "de": 9.782055796846265e-05,
+        "it": 6.847439057792385e-05
+      }
+    },
+    "B": {
+      "rows": 12530,
+      "labelled": 2481,
+      "positive_rate": 0.343409915356711,
+      "airlines": 250,
+      "median_words": 84.0,
+      "date_min": "2013-02-06 00:00:00",
+      "date_max": "2026-09-25 00:00:00",
+      "cabin_share": {
+        "economy": 0.8094972067039106,
+        "business": 0.10893854748603352,
+        "premium-economy": 0.06344772545889864,
+        "first": 0.018036711891460496,
+        "NaN": 7.980845969672785e-05
+      },
+      "top_languages": {
+        "en": 0.9743016759776536,
+        "es": 0.0063048683160415,
+        "ru": 0.005267358339984038,
+        "ar": 0.0016759776536312849,
+        "tr": 0.0012769353551476455
+      }
+    }
+  },
+  "split_positive_rate": {
+    "external": 0.343409915356711,
+    "test": 0.1791463017269469,
+    "train": 0.46085461483624773,
+    "val": 0.22480771737713467
+  },
+  "a_vs_b_length_ks": {
+    "statistic": 0.20951473789664593,
+    "p": 0.0
+  },
+  "cabin_vs_label_chi2": {
+    "chi2": 4430.317935299519,
+    "p": 0.0,
+    "cramers_v": 0.20694469532980758
+  },
+  "airline_tests": [
+    {
+      "airline": "Frontier Airlines",
+      "n": 3535,
+      "positive_rate": 0.07609618104667609,
+      "difference_vs_rest": -0.31804524742342816,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    {
+      "airline": "Spirit Airlines",
+      "n": 5031,
+      "positive_rate": 0.13555953090836811,
+      "difference_vs_rest": -0.26039919209748597,
+      "p_holm": 1.548954308147614e-298,
+      "significant": true
+    },
+    {
+      "airline": "American Airlines",
+      "n": 5777,
+      "positive_rate": 0.14003808204950666,
+      "difference_vs_rest": -0.2576664518589028,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    {
+      "airline": "Allegiant Air",
+      "n": 1933,
+      "positive_rate": 0.17640972581479566,
+      "difference_vs_rest": -0.21071824666638486,
+      "p_holm": 1.1776406811762468e-77,
+      "significant": true
+    },
+    {
+      "airline": "Flair Airlines",
+      "n": 955,
+      "positive_rate": 0.17905759162303664,
+      "difference_vs_rest": -0.2060104916765595,
+      "p_holm": 4.542219800319708e-37,
+      "significant": true
+    },
+    {
+      "airline": "United Airlines",
+      "n": 4749,
+      "positive_rate": 0.18782901663508106,
+      "difference_vs_rest": -0.2048299150322524,
+      "p_holm": 5.526415600360472e-175,
+      "significant": true
+    },
+    {
+      "airline": "Air Canada rouge",
+      "n": 1203,
+      "positive_rate": 0.18453865336658354,
+      "difference_vs_rest": -0.20096988412413658,
+      "p_holm": 2.5167898925582975e-44,
+      "significant": true
+    },
+    {
+      "airline": "VietJet Air",
+      "n": 596,
+      "positive_rate": 0.19463087248322147,
+      "difference_vs_rest": -0.18961818293239563,
+      "p_holm": 1.0203044493870818e-19,
+      "significant": true
+    },
+    {
+      "airline": "Sunwing Airlines",
+      "n": 723,
+      "positive_rate": 0.21991701244813278,
+      "difference_vs_rest": -0.1643891793650784,
+      "p_holm": 5.8701099072052215e-18,
+      "significant": true
+    },
+    {
+      "airline": "Vueling",
+      "n": 1211,
+      "positive_rate": 0.22213047068538397,
+      "difference_vs_rest": -0.16294332877411297,
+      "p_holm": 2.4197632657255067e-29,
+      "significant": true
+    },
+    {
+      "airline": "WOW air",
+      "n": 579,
+      "positive_rate": 0.22625215889464595,
+      "difference_vs_rest": -0.15778506724629,
+      "p_holm": 2.801900916524333e-13,
+      "significant": true
+    },
+    {
+      "airline": "Swoop",
+      "n": 728,
+      "positive_rate": 0.23076923076923078,
+      "difference_vs_rest": -0.15346722243273964,
+      "p_holm": 9.114043911626678e-16,
+      "significant": true
+    },
+    {
+      "airline": "JetBlue Airways",
+      "n": 1581,
+      "positive_rate": 0.2333965844402277,
+      "difference_vs_rest": -0.15209925746266062,
+      "p_holm": 3.0129208805424634e-33,
+      "significant": true
+    },
+    {
+      "airline": "Wizz",
+      "n": 1390,
+      "positive_rate": 0.24316546762589927,
+      "difference_vs_rest": -0.14190761990062842,
+      "p_holm": 1.5992775620479922e-25,
+      "significant": true
+    },
+    {
+      "airline": "Avianca",
+      "n": 674,
+      "positive_rate": 0.25370919881305637,
+      "difference_vs_rest": -0.1302934007891257,
+      "p_holm": 1.4629462691883992e-10,
+      "significant": true
+    },
+    {
+      "airline": "WestJet",
+      "n": 1014,
+      "positive_rate": 0.25542406311637084,
+      "difference_vs_rest": -0.12899904040685717,
+      "p_holm": 1.7588110029714102e-15,
+      "significant": true
+    },
+    {
+      "airline": "Tigerair Australia",
+      "n": 505,
+      "positive_rate": 0.2693069306930693,
+      "difference_vs_rest": -0.11440176842119193,
+      "p_holm": 3.4498769917813196e-06,
+      "significant": true
+    },
+    {
+      "airline": "Air Canada",
+      "n": 2296,
+      "positive_rate": 0.2804878048780488,
+      "difference_vs_rest": -0.10501433657814141,
+      "p_holm": 6.728955085680478e-23,
+      "significant": true
+    },
+    {
+      "airline": "Jetstar",
+      "n": 1272,
+      "positive_rate": 0.2806603773584906,
+      "difference_vs_rest": -0.10377442592214653,
+      "p_holm": 1.5059402657707746e-12,
+      "significant": true
+    },
+    {
+      "airline": "TAP Portugal",
+      "n": 1479,
+      "positive_rate": 0.28735632183908044,
+      "difference_vs_rest": -0.09719340073881116,
+      "p_holm": 9.188858865334108e-13,
+      "significant": true
+    },
+    {
+      "airline": "Aeromexico",
+      "n": 681,
+      "positive_rate": 0.28928046989721,
+      "difference_vs_rest": -0.09449256131001421,
+      "p_holm": 1.0313126521378004e-05,
+      "significant": true
+    },
+    {
+      "airline": "Etihad Airways",
+      "n": 1726,
+      "positive_rate": 0.3093858632676709,
+      "difference_vs_rest": -0.07502439722465759,
+      "p_holm": 6.583234320726696e-09,
+      "significant": true
+    },
+    {
+      "airline": "Delta Air Lines",
+      "n": 2924,
+      "positive_rate": 0.3173734610123119,
+      "difference_vs_rest": -0.06770669688666497,
+      "p_holm": 4.3697491951434546e-12,
+      "significant": true
+    },
+    {
+      "airline": "SpiceJet",
+      "n": 588,
+      "positive_rate": 0.3333333333333333,
+      "difference_vs_rest": -0.05009838646202286,
+      "p_holm": 0.22887248576081523,
+      "significant": false
+    },
+    {
+      "airline": "Southwest Airlines",
+      "n": 1784,
+      "positive_rate": 0.3447309417040359,
+      "difference_vs_rest": -0.03909487168451892,
+      "p_holm": 0.016728128809738445,
+      "significant": true
+    },
+    {
+      "airline": "Thomas Cook Airlines",
+      "n": 641,
+      "positive_rate": 0.35257410296411856,
+      "difference_vs_rest": -0.03076234756596896,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Air China",
+      "n": 761,
+      "positive_rate": 0.36530880420499345,
+      "difference_vs_rest": -0.017968517485802582,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Air India",
+      "n": 1239,
+      "positive_rate": 0.3696529459241324,
+      "difference_vs_rest": -0.01365612734127275,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "SAS",
+      "n": 883,
+      "positive_rate": 0.3725934314835787,
+      "difference_vs_rest": -0.010642051273340725,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Alaska Airlines",
+      "n": 989,
+      "positive_rate": 0.3751263902932255,
+      "difference_vs_rest": -0.008095490602476774,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Iberia",
+      "n": 861,
+      "positive_rate": 0.37514518002322883,
+      "difference_vs_rest": -0.008066318788021387,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Turkish Airlines",
+      "n": 2430,
+      "positive_rate": 0.37983539094650204,
+      "difference_vs_rest": -0.003388721761167446,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Ryanair",
+      "n": 2226,
+      "positive_rate": 0.3867924528301887,
+      "difference_vs_rest": 0.0037301140769637753,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Hawaiian Airlines",
+      "n": 535,
+      "positive_rate": 0.38691588785046727,
+      "difference_vs_rest": 0.003792172353825396,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "LOT Polish Airlines",
+      "n": 672,
+      "positive_rate": 0.3913690476190476,
+      "difference_vs_rest": 0.0082799145299145,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Brussels Airlines",
+      "n": 541,
+      "positive_rate": 0.39186691312384475,
+      "difference_vs_rest": 0.008769762062253772,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Icelandair",
+      "n": 691,
+      "positive_rate": 0.3950795947901592,
+      "difference_vs_rest": 0.012017262832350717,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Alitalia",
+      "n": 691,
+      "positive_rate": 0.402315484804631,
+      "difference_vs_rest": 0.019302395979867604,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "British Airways",
+      "n": 3674,
+      "positive_rate": 0.4036472509526402,
+      "difference_vs_rest": 0.02126804767321977,
+      "p_holm": 0.18449322664686024,
+      "significant": false
+    },
+    {
+      "airline": "Ethiopian Airlines",
+      "n": 575,
+      "positive_rate": 0.4121739130434783,
+      "difference_vs_rest": 0.02919456172084145,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "airline": "Air Transat",
+      "n": 756,
+      "positive_rate": 0.4166666666666667,
+      "difference_vs_rest": 0.03377286345001579,
+      "p_holm": 0.8555622558961818,
+      "significant": false
+    },
+    {
+      "airline": "Jet Airways",
+      "n": 1058,
+      "positive_rate": 0.41965973534971646,
+      "difference_vs_rest": 0.03689804710221223,
+      "p_holm": 0.238891072965694,
+      "significant": false
+    },
+    {
+      "airline": "Scoot",
+      "n": 653,
+      "positive_rate": 0.4226646248085758,
+      "difference_vs_rest": 0.03977513428433266,
+      "p_holm": 0.5945193992998181,
+      "significant": false
+    },
+    {
+      "airline": "Thomson Airways",
+      "n": 586,
+      "positive_rate": 0.4351535836177474,
+      "difference_vs_rest": 0.05230987727588088,
+      "p_holm": 0.18449322664686024,
+      "significant": false
+    },
+    {
+      "airline": "China Eastern",
+      "n": 680,
+      "positive_rate": 0.43676470588235294,
+      "difference_vs_rest": 0.053980209880462204,
+      "p_holm": 0.08198696534929964,
+      "significant": false
+    },
+    {
+      "airline": "Austrian Airlines",
+      "n": 732,
+      "positive_rate": 0.4562841530054645,
+      "difference_vs_rest": 0.0736680893182256,
+      "p_holm": 0.001013372610565272,
+      "significant": true
+    },
+    {
+      "airline": "easyJet",
+      "n": 1465,
+      "positive_rate": 0.46552901023890786,
+      "difference_vs_rest": 0.08358325634114777,
+      "p_holm": 2.123454978351122e-09,
+      "significant": true
+    },
+    {
+      "airline": "Norwegian",
+      "n": 1320,
+      "positive_rate": 0.4659090909090909,
+      "difference_vs_rest": 0.08384820376436497,
+      "p_holm": 1.4865005908404578e-08,
+      "significant": true
+    },
+    {
+      "airline": "AirAsia",
+      "n": 923,
+      "positive_rate": 0.466955579631636,
+      "difference_vs_rest": 0.08457563787160438,
+      "p_holm": 3.573476339931645e-06,
+      "significant": true
+    },
+    {
+      "airline": "Philippine Airlines",
+      "n": 882,
+      "positive_rate": 0.46938775510204084,
+      "difference_vs_rest": 0.08699476475215034,
+      "p_holm": 3.276837468512437e-06,
+      "significant": true
+    },
+    {
+      "airline": "Air France",
+      "n": 1309,
+      "positive_rate": 0.47135217723453016,
+      "difference_vs_rest": 0.08935275195286863,
+      "p_holm": 1.3331354293989833e-09,
+      "significant": true
+    },
+    {
+      "airline": "Air New Zealand",
+      "n": 836,
+      "positive_rate": 0.47607655502392343,
+      "difference_vs_rest": 0.09369924714953493,
+      "p_holm": 8.004391262424064e-07,
+      "significant": true
+    },
+    {
+      "airline": "Virgin Atlantic",
+      "n": 836,
+      "positive_rate": 0.4784688995215311,
+      "difference_vs_rest": 0.09611131706926662,
+      "p_holm": 3.625368626363753e-07,
+      "significant": true
+    },
+    {
+      "airline": "Finnair",
+      "n": 883,
+      "positive_rate": 0.4813137032842582,
+      "difference_vs_rest": 0.09902547988892546,
+      "p_holm": 5.024051135578784e-08,
+      "significant": true
+    },
+    {
+      "airline": "Virgin Australia",
+      "n": 962,
+      "positive_rate": 0.49064449064449067,
+      "difference_vs_rest": 0.1085221593585704,
+      "p_holm": 1.939531627689075e-10,
+      "significant": true
+    },
+    {
+      "airline": "Aer Lingus",
+      "n": 985,
+      "positive_rate": 0.49137055837563454,
+      "difference_vs_rest": 0.10927994470357821,
+      "p_holm": 8.165338845689342e-11,
+      "significant": true
+    },
+    {
+      "airline": "Emirates",
+      "n": 2301,
+      "positive_rate": 0.4954367666232073,
+      "difference_vs_rest": 0.11487895942395182,
+      "p_holm": 1.963025162954365e-27,
+      "significant": true
+    },
+    {
+      "airline": "KLM",
+      "n": 1536,
+      "positive_rate": 0.5234375,
+      "difference_vs_rest": 0.1424340439161006,
+      "p_holm": 2.3663295330963034e-28,
+      "significant": true
+    },
+    {
+      "airline": "Lufthansa",
+      "n": 2355,
+      "positive_rate": 0.5261146496815287,
+      "difference_vs_rest": 0.1463423388467685,
+      "p_holm": 1.769043486158012e-45,
+      "significant": true
+    },
+    {
+      "airline": "Malaysia Airlines",
+      "n": 1362,
+      "positive_rate": 0.5418502202643172,
+      "difference_vs_rest": 0.16084968490056722,
+      "p_holm": 4.1545986810342694e-32,
+      "significant": true
+    },
+    {
+      "airline": "Swiss International Air Lines",
+      "n": 1014,
+      "positive_rate": 0.5433925049309665,
+      "difference_vs_rest": 0.1618543777944043,
+      "p_holm": 2.519150634801654e-24,
+      "significant": true
+    },
+    {
+      "airline": "SriLankan Airlines",
+      "n": 627,
+      "positive_rate": 0.5534290271132376,
+      "difference_vs_rest": 0.17133633117520553,
+      "p_holm": 6.138641488336131e-17,
+      "significant": true
+    },
+    {
+      "airline": "Qantas",
+      "n": 1840,
+      "positive_rate": 0.5543478260869565,
+      "difference_vs_rest": 0.17434224773097773,
+      "p_holm": 1.103405545868879e-50,
+      "significant": true
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "n": 687,
+      "positive_rate": 0.5705967976710334,
+      "difference_vs_rest": 0.18872149606872501,
+      "p_holm": 1.7151898438102096e-22,
+      "significant": true
+    },
+    {
+      "airline": "Aeroflot",
+      "n": 593,
+      "positive_rate": 0.5935919055649241,
+      "difference_vs_rest": 0.21167622691091714,
+      "p_holm": 2.005943453070231e-24,
+      "significant": true
+    },
+    {
+      "airline": "Jet2",
+      "n": 570,
+      "positive_rate": 0.6140350877192983,
+      "difference_vs_rest": 0.23218614321911135,
+      "p_holm": 3.101783084876305e-28,
+      "significant": true
+    },
+    {
+      "airline": "Cathay Pacific",
+      "n": 1412,
+      "positive_rate": 0.6529745042492918,
+      "difference_vs_rest": 0.27361011764399107,
+      "p_holm": 4.231014349289433e-96,
+      "significant": true
+    },
+    {
+      "airline": "Thai Airways",
+      "n": 1002,
+      "positive_rate": 0.6706586826347305,
+      "difference_vs_rest": 0.29036113062240165,
+      "p_holm": 3.774254461134483e-77,
+      "significant": true
+    },
+    {
+      "airline": "Aegean Airlines",
+      "n": 758,
+      "positive_rate": 0.679419525065963,
+      "difference_vs_rest": 0.2984892008321994,
+      "p_holm": 7.541732005847772e-62,
+      "significant": true
+    },
+    {
+      "airline": "Singapore Airlines",
+      "n": 1500,
+      "positive_rate": 0.7153333333333334,
+      "difference_vs_rest": 0.3371366055118736,
+      "p_holm": 9.456341965223351e-155,
+      "significant": true
+    },
+    {
+      "airline": "Korean Air",
+      "n": 560,
+      "positive_rate": 0.7482142857142857,
+      "difference_vs_rest": 0.36708157925797696,
+      "p_holm": 3.152891851622932e-69,
+      "significant": true
+    },
+    {
+      "airline": "Qatar Airways",
+      "n": 2303,
+      "positive_rate": 0.7551020408163265,
+      "difference_vs_rest": 0.38053111262017936,
+      "p_holm": 5.100848340459366e-300,
+      "significant": true
+    },
+    {
+      "airline": "EVA Air",
+      "n": 635,
+      "positive_rate": 0.8141732283464567,
+      "difference_vs_rest": 0.4337237879322549,
+      "p_holm": 2.089694096186647e-109,
+      "significant": true
+    },
+    {
+      "airline": "All Nippon Airways (ANA)",
+      "n": 572,
+      "positive_rate": 0.8199300699300699,
+      "difference_vs_rest": 0.43924422748102604,
+      "p_holm": 3.735735149357875e-101,
+      "significant": true
+    },
+    {
+      "airline": "Asiana Airlines",
+      "n": 503,
+      "positive_rate": 0.827037773359841,
+      "difference_vs_rest": 0.4460891373313327,
+      "p_holm": 7.87318557432968e-92,
+      "significant": true
+    },
+    {
+      "airline": "China Southern",
+      "n": 1994,
+      "positive_rate": 0.8681043129388164,
+      "difference_vs_rest": 0.49460829362401304,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    {
+      "airline": "Garuda Indonesia",
+      "n": 895,
+      "positive_rate": 0.8748603351955307,
+      "difference_vs_rest": 0.49605974703570127,
+      "p_holm": 5.0029569115129544e-201,
+      "significant": true
+    }
+  ],
+  "cabin_tests": [
+    {
+      "cabin": "economy",
+      "n": 80526,
+      "positive_rate": 0.3368973995976455,
+      "difference_vs_rest": -0.23185474049920923,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    {
+      "cabin": "premium-economy",
+      "n": 4447,
+      "positive_rate": 0.4214076905779177,
+      "difference_vs_rest": 0.039297912496236875,
+      "p_holm": 1.3742313449152513e-07,
+      "significant": true
+    },
+    {
+      "cabin": "first",
+      "n": 2237,
+      "positive_rate": 0.5444792132320071,
+      "difference_vs_rest": 0.164278265211102,
+      "p_holm": 6.334781753391775e-56,
+      "significant": true
+    },
+    {
+      "cabin": "business",
+      "n": 13759,
+      "positive_rate": 0.6203212442764736,
+      "difference_vs_rest": 0.2737898831940289,
+      "p_holm": 0.0,
+      "significant": true
+    }
+  ],
+  "similar_airlines": {
+    "Aegean Airlines": [
+      {
+        "airline": "Asiana Airlines",
+        "similarity": 0.9853125792335183
+      },
+      {
+        "airline": "Garuda Indonesia",
+        "similarity": 0.9724146873789339
+      },
+      {
+        "airline": "SriLankan Airlines",
+        "similarity": 0.9639194129969438
+      }
+    ],
+    "Aer Lingus": [
+      {
+        "airline": "Aeroflot",
+        "similarity": 0.9488352076665091
+      },
+      {
+        "airline": "Malaysia Airlines",
+        "similarity": 0.9249413702639516
+      },
+      {
+        "airline": "Lufthansa",
+        "similarity": 0.9235269434365082
+      }
+    ],
+    "Aeroflot": [
+      {
+        "airline": "Malaysia Airlines",
+        "similarity": 0.9677447612269486
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9593867759059589
+      },
+      {
+        "airline": "Korean Air",
+        "similarity": 0.9541906935221119
+      }
+    ],
+    "Aeromexico": [
+      {
+        "airline": "Avianca",
+        "similarity": 0.9873377366345547
+      },
+      {
+        "airline": "JetBlue Airways",
+        "similarity": 0.9649295882635661
+      },
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9616100585301891
+      }
+    ],
+    "Air Canada": [
+      {
+        "airline": "Aeromexico",
+        "similarity": 0.9490837724120396
+      },
+      {
+        "airline": "Avianca",
+        "similarity": 0.9474703709941551
+      },
+      {
+        "airline": "JetBlue Airways",
+        "similarity": 0.9389392124649745
+      }
+    ],
+    "Air Canada rouge": [
+      {
+        "airline": "Swoop",
+        "similarity": 0.9163719232475367
+      },
+      {
+        "airline": "Spirit Airlines",
+        "similarity": 0.9065337565790773
+      },
+      {
+        "airline": "Flair Airlines",
+        "similarity": 0.897805269252919
+      }
+    ],
+    "Air China": [
+      {
+        "airline": "Jetstar",
+        "similarity": 0.8655497031948366
+      },
+      {
+        "airline": "Wizz",
+        "similarity": 0.847338248270711
+      },
+      {
+        "airline": "Vueling",
+        "similarity": 0.8390281832088671
+      }
+    ],
+    "Air France": [
+      {
+        "airline": "Air New Zealand",
+        "similarity": 0.9786618410874379
+      },
+      {
+        "airline": "Lufthansa",
+        "similarity": 0.9725832039971432
+      },
+      {
+        "airline": "KLM",
+        "similarity": 0.9488073909182346
+      }
+    ],
+    "Air India": [
+      {
+        "airline": "LOT Polish Airlines",
+        "similarity": 0.9255328650165827
+      },
+      {
+        "airline": "Tigerair Australia",
+        "similarity": 0.865809730544902
+      },
+      {
+        "airline": "SpiceJet",
+        "similarity": 0.8652964294459519
+      }
+    ],
+    "Air New Zealand": [
+      {
+        "airline": "Air France",
+        "similarity": 0.9786618410874379
+      },
+      {
+        "airline": "Lufthansa",
+        "similarity": 0.9744085845164064
+      },
+      {
+        "airline": "Qantas",
+        "similarity": 0.9689857809920724
+      }
+    ],
+    "Air Transat": [
+      {
+        "airline": "Icelandair",
+        "similarity": 0.7921689756990243
+      },
+      {
+        "airline": "Norwegian",
+        "similarity": 0.47940251322385097
+      },
+      {
+        "airline": "Aer Lingus",
+        "similarity": 0.4667581076841449
+      }
+    ],
+    "AirAsia": [
+      {
+        "airline": "easyJet",
+        "similarity": 0.9778024878332916
+      },
+      {
+        "airline": "Ryanair",
+        "similarity": 0.8514423463190096
+      },
+      {
+        "airline": "Scoot",
+        "similarity": 0.7864294621076927
+      }
+    ],
+    "Alaska Airlines": [
+      {
+        "airline": "JetBlue Airways",
+        "similarity": 0.9588587672870935
+      },
+      {
+        "airline": "Aeromexico",
+        "similarity": 0.9153998537568526
+      },
+      {
+        "airline": "TAP Portugal",
+        "similarity": 0.8862915594286676
+      }
+    ],
+    "Alitalia": [
+      {
+        "airline": "Air China",
+        "similarity": 0.7201895704798552
+      },
+      {
+        "airline": "China Eastern",
+        "similarity": 0.6489757147641975
+      },
+      {
+        "airline": "Air India",
+        "similarity": 0.6332553222117943
+      }
+    ],
+    "All Nippon Airways (ANA)": [
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9877739942919627
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.9875617112663733
+      },
+      {
+        "airline": "Singapore Airlines",
+        "similarity": 0.9875117878575422
+      }
+    ],
+    "Allegiant Air": [
+      {
+        "airline": "Vueling",
+        "similarity": 0.9982637741210261
+      },
+      {
+        "airline": "VietJet Air",
+        "similarity": 0.9981317013964667
+      },
+      {
+        "airline": "Wizz",
+        "similarity": 0.9970387638250578
+      }
+    ],
+    "American Airlines": [
+      {
+        "airline": "United Airlines",
+        "similarity": 0.9975372560290277
+      },
+      {
+        "airline": "Frontier Airlines",
+        "similarity": 0.9867630909704538
+      },
+      {
+        "airline": "Avianca",
+        "similarity": 0.9824819193413051
+      }
+    ],
+    "Asiana Airlines": [
+      {
+        "airline": "Garuda Indonesia",
+        "similarity": 0.9954617699330139
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.9906841692844478
+      },
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9869085852175499
+      }
+    ],
+    "Austrian Airlines": [
+      {
+        "airline": "Philippine Airlines",
+        "similarity": 0.8950718413543388
+      },
+      {
+        "airline": "KLM",
+        "similarity": 0.8939575577233415
+      },
+      {
+        "airline": "Swiss International Air Lines",
+        "similarity": 0.8925237738169863
+      }
+    ],
+    "Avianca": [
+      {
+        "airline": "Aeromexico",
+        "similarity": 0.9873377366345547
+      },
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9824819193413051
+      },
+      {
+        "airline": "United Airlines",
+        "similarity": 0.9790615866874773
+      }
+    ],
+    "British Airways": [
+      {
+        "airline": "Virgin Australia",
+        "similarity": 0.7486245589329706
+      },
+      {
+        "airline": "Thomson Airways",
+        "similarity": 0.7309152135655496
+      },
+      {
+        "airline": "Virgin Atlantic",
+        "similarity": 0.7249550054996574
+      }
+    ],
+    "Brussels Airlines": [
+      {
+        "airline": "TAP Portugal",
+        "similarity": 0.9486221759226791
+      },
+      {
+        "airline": "Hawaiian Airlines",
+        "similarity": 0.9172205906640892
+      },
+      {
+        "airline": "Tigerair Australia",
+        "similarity": 0.9169658096708514
+      }
+    ],
+    "Cathay Pacific": [
+      {
+        "airline": "Singapore Airlines",
+        "similarity": 0.9895984958955334
+      },
+      {
+        "airline": "Thai Airways",
+        "similarity": 0.9850824160513063
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9830866534180973
+      }
+    ],
+    "China Eastern": [
+      {
+        "airline": "Air China",
+        "similarity": 0.6623686729125982
+      },
+      {
+        "airline": "Alitalia",
+        "similarity": 0.6489757147641975
+      },
+      {
+        "airline": "Jet Airways",
+        "similarity": 0.6416012726199468
+      }
+    ],
+    "China Southern": [
+      {
+        "airline": "EVA Air",
+        "similarity": 0.996414840815489
+      },
+      {
+        "airline": "Garuda Indonesia",
+        "similarity": 0.9948710069091368
+      },
+      {
+        "airline": "Korean Air",
+        "similarity": 0.991214536807659
+      }
+    ],
+    "Delta Air Lines": [
+      {
+        "airline": "Air Canada",
+        "similarity": 0.916730363746467
+      },
+      {
+        "airline": "Etihad Airways",
+        "similarity": 0.9094881460306395
+      },
+      {
+        "airline": "JetBlue Airways",
+        "similarity": 0.8820921765625042
+      }
+    ],
+    "EVA Air": [
+      {
+        "airline": "Thai Airways",
+        "similarity": 0.997294384976954
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.996414840815489
+      },
+      {
+        "airline": "Korean Air",
+        "similarity": 0.9964034585617422
+      }
+    ],
+    "Emirates": [
+      {
+        "airline": "Air New Zealand",
+        "similarity": 0.8863135647361842
+      },
+      {
+        "airline": "Air France",
+        "similarity": 0.8736257082576904
+      },
+      {
+        "airline": "Cathay Pacific",
+        "similarity": 0.8680299289589123
+      }
+    ],
+    "Ethiopian Airlines": [
+      {
+        "airline": "Austrian Airlines",
+        "similarity": 0.6962512514451038
+      },
+      {
+        "airline": "Turkish Airlines",
+        "similarity": 0.6533159482783951
+      },
+      {
+        "airline": "Aeroflot",
+        "similarity": 0.5862687650447151
+      }
+    ],
+    "Etihad Airways": [
+      {
+        "airline": "Delta Air Lines",
+        "similarity": 0.9094881460306395
+      },
+      {
+        "airline": "Air Canada",
+        "similarity": 0.8880513368858336
+      },
+      {
+        "airline": "Iberia",
+        "similarity": 0.8748775257298335
+      }
+    ],
+    "Finnair": [
+      {
+        "airline": "Korean Air",
+        "similarity": 0.9110037723409754
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.8979606337692425
+      },
+      {
+        "airline": "Garuda Indonesia",
+        "similarity": 0.8957985500238014
+      }
+    ],
+    "Flair Airlines": [
+      {
+        "airline": "Swoop",
+        "similarity": 0.9971335153564741
+      },
+      {
+        "airline": "WOW air",
+        "similarity": 0.9950820105673569
+      },
+      {
+        "airline": "Spirit Airlines",
+        "similarity": 0.9942409617982354
+      }
+    ],
+    "Frontier Airlines": [
+      {
+        "airline": "Spirit Airlines",
+        "similarity": 0.9962603820687762
+      },
+      {
+        "airline": "Swoop",
+        "similarity": 0.9873708703848749
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9873170303371644
+      }
+    ],
+    "Garuda Indonesia": [
+      {
+        "airline": "Asiana Airlines",
+        "similarity": 0.9954617699330139
+      },
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9954561035956109
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.9948710069091368
+      }
+    ],
+    "Hawaiian Airlines": [
+      {
+        "airline": "WestJet",
+        "similarity": 0.9607849476297808
+      },
+      {
+        "airline": "TAP Portugal",
+        "similarity": 0.9488171397599324
+      },
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9433263879712155
+      }
+    ],
+    "Iberia": [
+      {
+        "airline": "Etihad Airways",
+        "similarity": 0.8748775257298335
+      },
+      {
+        "airline": "JetBlue Airways",
+        "similarity": 0.8347493609829761
+      },
+      {
+        "airline": "Delta Air Lines",
+        "similarity": 0.8000306780171046
+      }
+    ],
+    "Icelandair": [
+      {
+        "airline": "Air Transat",
+        "similarity": 0.7921689756990243
+      },
+      {
+        "airline": "Iberia",
+        "similarity": 0.6965447932656266
+      },
+      {
+        "airline": "Delta Air Lines",
+        "similarity": 0.6353157118381043
+      }
+    ],
+    "Jet Airways": [
+      {
+        "airline": "Iberia",
+        "similarity": 0.6873171609447506
+      },
+      {
+        "airline": "China Eastern",
+        "similarity": 0.6416012726199468
+      },
+      {
+        "airline": "Air China",
+        "similarity": 0.5753729612301812
+      }
+    ],
+    "Jet2": [
+      {
+        "airline": "Vietnam Airlines",
+        "similarity": 0.8337500312830448
+      },
+      {
+        "airline": "Aegean Airlines",
+        "similarity": 0.7188758301968141
+      },
+      {
+        "airline": "Asiana Airlines",
+        "similarity": 0.6259835030860915
+      }
+    ],
+    "JetBlue Airways": [
+      {
+        "airline": "Aeromexico",
+        "similarity": 0.9649295882635661
+      },
+      {
+        "airline": "Alaska Airlines",
+        "similarity": 0.9588587672870935
+      },
+      {
+        "airline": "Air Canada",
+        "similarity": 0.9389392124649745
+      }
+    ],
+    "Jetstar": [
+      {
+        "airline": "Vueling",
+        "similarity": 0.9862515172748053
+      },
+      {
+        "airline": "Frontier Airlines",
+        "similarity": 0.9851319924450568
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9847299482347415
+      }
+    ],
+    "KLM": [
+      {
+        "airline": "Lufthansa",
+        "similarity": 0.9858462739682221
+      },
+      {
+        "airline": "Swiss International Air Lines",
+        "similarity": 0.9848776859411879
+      },
+      {
+        "airline": "Qantas",
+        "similarity": 0.9664186868738436
+      }
+    ],
+    "Korean Air": [
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.997689404253018
+      },
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9964034585617422
+      },
+      {
+        "airline": "Garuda Indonesia",
+        "similarity": 0.994348820541569
+      }
+    ],
+    "LOT Polish Airlines": [
+      {
+        "airline": "Air India",
+        "similarity": 0.9255328650165827
+      },
+      {
+        "airline": "Brussels Airlines",
+        "similarity": 0.8615861849431585
+      },
+      {
+        "airline": "TAP Portugal",
+        "similarity": 0.8410786534833754
+      }
+    ],
+    "Lufthansa": [
+      {
+        "airline": "KLM",
+        "similarity": 0.9858462739682221
+      },
+      {
+        "airline": "Air New Zealand",
+        "similarity": 0.9744085845164064
+      },
+      {
+        "airline": "Air France",
+        "similarity": 0.9725832039971432
+      }
+    ],
+    "Malaysia Airlines": [
+      {
+        "airline": "Korean Air",
+        "similarity": 0.9800428157511615
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9773909801255326
+      },
+      {
+        "airline": "Cathay Pacific",
+        "similarity": 0.9757183340797145
+      }
+    ],
+    "Norwegian": [
+      {
+        "airline": "Aer Lingus",
+        "similarity": 0.8256794085144331
+      },
+      {
+        "airline": "Emirates",
+        "similarity": 0.8144773293852112
+      },
+      {
+        "airline": "Malaysia Airlines",
+        "similarity": 0.7463668948365542
+      }
+    ],
+    "Philippine Airlines": [
+      {
+        "airline": "SriLankan Airlines",
+        "similarity": 0.9421229199546922
+      },
+      {
+        "airline": "KLM",
+        "similarity": 0.9191761335374126
+      },
+      {
+        "airline": "Swiss International Air Lines",
+        "similarity": 0.9185248562340603
+      }
+    ],
+    "Qantas": [
+      {
+        "airline": "Singapore Airlines",
+        "similarity": 0.9845537812809725
+      },
+      {
+        "airline": "Cathay Pacific",
+        "similarity": 0.9810633691591181
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9743705738286816
+      }
+    ],
+    "Qatar Airways": [
+      {
+        "airline": "Korean Air",
+        "similarity": 0.997689404253018
+      },
+      {
+        "airline": "Thai Airways",
+        "similarity": 0.9948162780473886
+      },
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9943527970007143
+      }
+    ],
+    "Ryanair": [
+      {
+        "airline": "Tigerair Australia",
+        "similarity": 0.9149273562213858
+      },
+      {
+        "airline": "Wizz",
+        "similarity": 0.9006350200570171
+      },
+      {
+        "airline": "Scoot",
+        "similarity": 0.899266050655335
+      }
+    ],
+    "SAS": [
+      {
+        "airline": "WestJet",
+        "similarity": 0.9365948907909841
+      },
+      {
+        "airline": "Swoop",
+        "similarity": 0.9350561832933117
+      },
+      {
+        "airline": "Flair Airlines",
+        "similarity": 0.9347791806317587
+      }
+    ],
+    "Scoot": [
+      {
+        "airline": "Ryanair",
+        "similarity": 0.899266050655335
+      },
+      {
+        "airline": "WOW air",
+        "similarity": 0.8091363296078475
+      },
+      {
+        "airline": "AirAsia",
+        "similarity": 0.7864294621076927
+      }
+    ],
+    "Singapore Airlines": [
+      {
+        "airline": "Thai Airways",
+        "similarity": 0.9935163948294465
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9935105105713591
+      },
+      {
+        "airline": "EVA Air",
+        "similarity": 0.9905693767966947
+      }
+    ],
+    "Southwest Airlines": [
+      {
+        "airline": "Sunwing Airlines",
+        "similarity": 0.9766186297257167
+      },
+      {
+        "airline": "Vueling",
+        "similarity": 0.9650429964848294
+      },
+      {
+        "airline": "Tigerair Australia",
+        "similarity": 0.9644812542469026
+      }
+    ],
+    "SpiceJet": [
+      {
+        "airline": "Tigerair Australia",
+        "similarity": 0.9815855060055468
+      },
+      {
+        "airline": "VietJet Air",
+        "similarity": 0.9782417477139009
+      },
+      {
+        "airline": "Vueling",
+        "similarity": 0.9768932082889744
+      }
+    ],
+    "Spirit Airlines": [
+      {
+        "airline": "Frontier Airlines",
+        "similarity": 0.9962603820687762
+      },
+      {
+        "airline": "Flair Airlines",
+        "similarity": 0.9942409617982354
+      },
+      {
+        "airline": "Swoop",
+        "similarity": 0.9934535574844042
+      }
+    ],
+    "SriLankan Airlines": [
+      {
+        "airline": "Swiss International Air Lines",
+        "similarity": 0.9779879551340672
+      },
+      {
+        "airline": "Asiana Airlines",
+        "similarity": 0.9698461398356207
+      },
+      {
+        "airline": "Aegean Airlines",
+        "similarity": 0.9639194129969438
+      }
+    ],
+    "Sunwing Airlines": [
+      {
+        "airline": "Frontier Airlines",
+        "similarity": 0.9781951691580486
+      },
+      {
+        "airline": "Southwest Airlines",
+        "similarity": 0.9766186297257167
+      },
+      {
+        "airline": "Jetstar",
+        "similarity": 0.9761993729050003
+      }
+    ],
+    "Swiss International Air Lines": [
+      {
+        "airline": "KLM",
+        "similarity": 0.9848776859411879
+      },
+      {
+        "airline": "SriLankan Airlines",
+        "similarity": 0.9779879551340672
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9745261001383352
+      }
+    ],
+    "Swoop": [
+      {
+        "airline": "Flair Airlines",
+        "similarity": 0.9971335153564741
+      },
+      {
+        "airline": "Spirit Airlines",
+        "similarity": 0.9934535574844042
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.988181489071595
+      }
+    ],
+    "TAP Portugal": [
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9616835679832474
+      },
+      {
+        "airline": "Aeromexico",
+        "similarity": 0.9527775028552309
+      },
+      {
+        "airline": "Hawaiian Airlines",
+        "similarity": 0.9488171397599324
+      }
+    ],
+    "Thai Airways": [
+      {
+        "airline": "EVA Air",
+        "similarity": 0.997294384976954
+      },
+      {
+        "airline": "Qatar Airways",
+        "similarity": 0.9948162780473886
+      },
+      {
+        "airline": "Singapore Airlines",
+        "similarity": 0.9935163948294465
+      }
+    ],
+    "Thomas Cook Airlines": [
+      {
+        "airline": "Air Canada rouge",
+        "similarity": 0.5941222137904528
+      },
+      {
+        "airline": "SpiceJet",
+        "similarity": 0.430824199746482
+      },
+      {
+        "airline": "Southwest Airlines",
+        "similarity": 0.41655939787045315
+      }
+    ],
+    "Thomson Airways": [
+      {
+        "airline": "Virgin Atlantic",
+        "similarity": 0.7563712396213366
+      },
+      {
+        "airline": "British Airways",
+        "similarity": 0.7309152135655496
+      },
+      {
+        "airline": "Virgin Australia",
+        "similarity": 0.7022551791636092
+      }
+    ],
+    "Tigerair Australia": [
+      {
+        "airline": "Wizz",
+        "similarity": 0.9883003897491848
+      },
+      {
+        "airline": "Vueling",
+        "similarity": 0.9867910358693958
+      },
+      {
+        "airline": "VietJet Air",
+        "similarity": 0.9848669100390417
+      }
+    ],
+    "Turkish Airlines": [
+      {
+        "airline": "Iberia",
+        "similarity": 0.7457161324515663
+      },
+      {
+        "airline": "Ethiopian Airlines",
+        "similarity": 0.6533159482783951
+      },
+      {
+        "airline": "Austrian Airlines",
+        "similarity": 0.6199574383346086
+      }
+    ],
+    "United Airlines": [
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9975372560290277
+      },
+      {
+        "airline": "Frontier Airlines",
+        "similarity": 0.9867050042829757
+      },
+      {
+        "airline": "WestJet",
+        "similarity": 0.9814180515778854
+      }
+    ],
+    "VietJet Air": [
+      {
+        "airline": "Vueling",
+        "similarity": 0.9989768916572753
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9981317013964667
+      },
+      {
+        "airline": "Wizz",
+        "similarity": 0.9952490081988651
+      }
+    ],
+    "Vietnam Airlines": [
+      {
+        "airline": "Aegean Airlines",
+        "similarity": 0.8941904862561008
+      },
+      {
+        "airline": "Asiana Airlines",
+        "similarity": 0.884027856783386
+      },
+      {
+        "airline": "China Southern",
+        "similarity": 0.8768280488397846
+      }
+    ],
+    "Virgin Atlantic": [
+      {
+        "airline": "Singapore Airlines",
+        "similarity": 0.903028833601941
+      },
+      {
+        "airline": "Cathay Pacific",
+        "similarity": 0.9022761526404823
+      },
+      {
+        "airline": "Qantas",
+        "similarity": 0.8951567820397265
+      }
+    ],
+    "Virgin Australia": [
+      {
+        "airline": "China Southern",
+        "similarity": 0.8240453316558647
+      },
+      {
+        "airline": "All Nippon Airways (ANA)",
+        "similarity": 0.821639620693128
+      },
+      {
+        "airline": "Cathay Pacific",
+        "similarity": 0.8209177257991194
+      }
+    ],
+    "Vueling": [
+      {
+        "airline": "VietJet Air",
+        "similarity": 0.9989768916572753
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9982637741210261
+      },
+      {
+        "airline": "Wizz",
+        "similarity": 0.9965871888571628
+      }
+    ],
+    "WOW air": [
+      {
+        "airline": "Flair Airlines",
+        "similarity": 0.9950820105673569
+      },
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9873691657661409
+      },
+      {
+        "airline": "Swoop",
+        "similarity": 0.9870483883405056
+      }
+    ],
+    "WestJet": [
+      {
+        "airline": "United Airlines",
+        "similarity": 0.9814180515778854
+      },
+      {
+        "airline": "American Airlines",
+        "similarity": 0.9757923874292762
+      },
+      {
+        "airline": "Swoop",
+        "similarity": 0.9739168599322783
+      }
+    ],
+    "Wizz": [
+      {
+        "airline": "Allegiant Air",
+        "similarity": 0.9970387638250578
+      },
+      {
+        "airline": "Vueling",
+        "similarity": 0.9965871888571628
+      },
+      {
+        "airline": "VietJet Air",
+        "similarity": 0.9952490081988651
+      }
+    ],
+    "easyJet": [
+      {
+        "airline": "AirAsia",
+        "similarity": 0.9778024878332916
+      },
+      {
+        "airline": "Ryanair",
+        "similarity": 0.7561137595968658
+      },
+      {
+        "airline": "Scoot",
+        "similarity": 0.6969135478517166
+      }
+    ]
+  }
+}

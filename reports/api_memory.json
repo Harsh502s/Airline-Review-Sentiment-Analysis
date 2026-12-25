@@ -1,0 +1,58 @@
+{
+  "setup": "API process (python -m airline_reviews.api), fresh per run, one user, Windows laptop, Qdrant Cloud collection reviews_eval, keys from .env (Langfuse on). Working set after each step: start, /predict, /search (3 calls), /ask.",
+  "hybrid_before": {
+    "start": {
+      "rss_mb": 184,
+      "peak_mb": 184
+    },
+    "predict": {
+      "rss_mb": 196,
+      "peak_mb": 196
+    },
+    "search": {
+      "rss_mb": 369,
+      "peak_mb": 400
+    },
+    "ask": {
+      "rss_mb": 433,
+      "peak_mb": 433
+    },
+    "note": "/ask returned 500 (source lookup) or 429 (LLM quota)"
+  },
+  "bm25": {
+    "start": {
+      "rss_mb": 183,
+      "peak_mb": 183
+    },
+    "predict": {
+      "rss_mb": 195,
+      "peak_mb": 195
+    },
+    "search": {
+      "rss_mb": 248,
+      "peak_mb": 250
+    },
+    "ask": {
+      "rss_mb": 312,
+      "peak_mb": 312
+    }
+  },
+  "bm25_rerank": {
+    "start": {
+      "rss_mb": 183,
+      "peak_mb": 183
+    },
+    "predict": {
+      "rss_mb": 195,
+      "peak_mb": 195
+    },
+    "search": {
+      "rss_mb": 430,
+      "peak_mb": 430
+    },
+    "ask": {
+      "rss_mb": 490,
+      "peak_mb": 490
+    }
+  }
+}

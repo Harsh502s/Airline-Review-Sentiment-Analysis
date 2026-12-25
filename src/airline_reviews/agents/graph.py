@@ -44,12 +44,17 @@ def _table(result: dict) -> str:
     return "\n".join(lines)
 
 
+def choose_route(question: str, llm: LLM) -> str:
+    """Return "search", "sql" or "refuse"; anything unexpected is a refusal."""
+    choice = parse_json(llm.complete(question, ROUTER, as_json=True)).get("route")
+    return choice if choice in ("search", "sql") else "refuse"
+
+
 def build_agent(llm: LLM, tools: Tools) -> Any:
     """Compile the graph; call `.invoke({"question": ...})`."""
 
     def route(state: State) -> State:
-        choice = parse_json(llm.complete(state["question"], ROUTER, as_json=True)).get("route")
-        return {"route": choice if choice in ("search", "sql") else "refuse"}
+        return {"route": choose_route(state["question"], llm)}
 
     def search(state: State) -> State:
         result = answer(state["question"], tools.store, llm, scorer=tools.scorer)

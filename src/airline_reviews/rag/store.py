@@ -54,6 +54,11 @@ def client_from_env() -> QdrantClient:
     return QdrantClient(path=os.getenv("QDRANT_PATH") or "data/qdrant")
 
 
+def collection_from_env() -> str:
+    """QDRANT_COLLECTION names a Cloud collection; a local index is always "reviews"."""
+    return (os.getenv("QDRANT_URL") and os.getenv("QDRANT_COLLECTION")) or COLLECTION
+
+
 class Store:
     """Index reviews and search them."""
 

@@ -1,0 +1,32 @@
+name: Weekly data check
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scrape-validate-drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Scrape all reviews
+        run: python -m airline_reviews.scrape_reviews
+      - name: Validate and rebuild the clean table (data contracts)
+        run: python -m airline_reviews.pipeline
+      - name: Check drift
+        run: python -m airline_reviews.api.drift
+      # Only the report: the scraped CSV holds reviewer names and must not be published.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drift-report
+          path: data/drift.json
+          if-no-files-found: ignore

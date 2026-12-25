@@ -1,0 +1,8 @@
+# Run from the repo root: dbt build --project-dir dbt --profiles-dir dbt
+airline_reviews:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('AIRLINE_DATA_DIR', 'data') }}/warehouse.duckdb"
+      threads: 4

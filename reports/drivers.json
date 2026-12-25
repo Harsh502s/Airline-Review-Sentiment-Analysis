@@ -1,0 +1,225 @@
+{
+  "note": "association, not cause",
+  "overall": {
+    "test_lightgbm": {
+      "n": 15345,
+      "positive_rate": 0.1791463017269469,
+      "macro_f1": 0.9386185022914559,
+      "accuracy": 0.963506028022157,
+      "brier": 0.027613780486779146,
+      "pr_auc_positive": 0.9607607803963685,
+      "pr_auc_negative": 0.9947636162887168
+    },
+    "test_logistic": {
+      "n": 15345,
+      "positive_rate": 0.1791463017269469,
+      "macro_f1": 0.9342442190623397,
+      "accuracy": 0.9605734767025089,
+      "brier": 0.029789469956446338,
+      "pr_auc_positive": 0.9573977521980188,
+      "pr_auc_negative": 0.9948912292098334
+    },
+    "mean_abs_shap": {
+      "value": 2.621880817918659,
+      "cabin_staff": 0.8046681160943473,
+      "ground_service": 0.7395210267266625,
+      "seat_comfort": 0.6224365321220825,
+      "food": 0.3199861680705413,
+      "entertainment": 0.22369296881456271
+    },
+    "odds_ratio_per_sd": {
+      "seat_comfort": 1.913957746062914,
+      "cabin_staff": 3.001896709256949,
+      "food": 1.5853802372207186,
+      "entertainment": 1.3078361367997762,
+      "ground_service": 2.4837636681815756,
+      "value": 11.449041131207743
+    },
+    "missing_rate_train": {
+      "seat_comfort": 0.049845543115136774,
+      "cabin_staff": 0.049412225157601936,
+      "food": 0.19362323702492276,
+      "entertainment": 0.3311807215442893,
+      "ground_service": 0.36844606589228557,
+      "value": 0.006122363400008387
+    }
+  },
+  "by_cabin": {
+    "business": {
+      "test_lightgbm": {
+        "n": 1439,
+        "positive_rate": 0.4079221681723419,
+        "macro_f1": 0.9284327416974023,
+        "accuracy": 0.9305072967338429,
+        "brier": 0.05159628855309707,
+        "pr_auc_positive": 0.9770076697440451,
+        "pr_auc_negative": 0.9830043698894829
+      },
+      "test_logistic": {
+        "n": 1439,
+        "positive_rate": 0.4079221681723419,
+        "macro_f1": 0.9286691517626997,
+        "accuracy": 0.9305072967338429,
+        "brier": 0.05048583449169903,
+        "pr_auc_positive": 0.9793714922215869,
+        "pr_auc_negative": 0.9849568412999526
+      },
+      "mean_abs_shap": {
+        "value": 2.92299943175633,
+        "cabin_staff": 0.9276265405304381,
+        "ground_service": 0.8167721641141187,
+        "seat_comfort": 0.5269114698005569,
+        "food": 0.4967138949275465,
+        "entertainment": 0.30350017700278414
+      },
+      "odds_ratio_per_sd": {
+        "seat_comfort": 1.7686970042247723,
+        "cabin_staff": 2.3770658103437223,
+        "food": 1.718686888413205,
+        "entertainment": 1.3816593633009344,
+        "ground_service": 2.1200775585183655,
+        "value": 7.6738382446332585
+      },
+      "missing_rate_train": {
+        "seat_comfort": 0.028076572470373748,
+        "cabin_staff": 0.026709206927985413,
+        "food": 0.046125797629899726,
+        "entertainment": 0.15095715587967184,
+        "ground_service": 0.4113947128532361,
+        "value": 0.0027347310847766638
+      }
+    },
+    "economy": {
+      "test_lightgbm": {
+        "n": 12965,
+        "positive_rate": 0.14893945237177014,
+        "macro_f1": 0.9360422082135007,
+        "accuracy": 0.9672194369456228,
+        "brier": 0.025310407913253053,
+        "pr_auc_positive": 0.9512420993723131,
+        "pr_auc_negative": 0.9953251201431419
+      },
+      "test_logistic": {
+        "n": 12965,
+        "positive_rate": 0.14893945237177014,
+        "macro_f1": 0.9302102726310988,
+        "accuracy": 0.9638256845352873,
+        "brier": 0.02721266189137884,
+        "pr_auc_positive": 0.9483446761486273,
+        "pr_auc_negative": 0.9955361197622391
+      },
+      "mean_abs_shap": {
+        "value": 2.6569972306588796,
+        "ground_service": 0.7536886334167089,
+        "cabin_staff": 0.7437576147603802,
+        "seat_comfort": 0.5409865016089395,
+        "food": 0.24334278264034587,
+        "entertainment": 0.22632322134329283
+      },
+      "odds_ratio_per_sd": {
+        "seat_comfort": 1.9080955408684568,
+        "cabin_staff": 3.062300840906864,
+        "food": 1.537048415101147,
+        "entertainment": 1.271719118784322,
+        "ground_service": 2.509409051877695,
+        "value": 12.035342776360581
+      },
+      "missing_rate_train": {
+        "seat_comfort": 0.05335757842921167,
+        "cabin_staff": 0.05330247593857909,
+        "food": 0.23372639776651238,
+        "entertainment": 0.3858827418999339,
+        "ground_service": 0.34249871427521855,
+        "value": 0.004573506722503857
+      }
+    },
+    "first": {
+      "test_lightgbm": {
+        "n": 268,
+        "positive_rate": 0.3694029850746269,
+        "macro_f1": 0.9395443266411009,
+        "accuracy": 0.9440298507462687,
+        "brier": 0.051798513327516296,
+        "pr_auc_positive": 0.9680115990075716,
+        "pr_auc_negative": 0.9876814079176053
+      },
+      "test_logistic": {
+        "n": 268,
+        "positive_rate": 0.3694029850746269,
+        "macro_f1": 0.9276110444177671,
+        "accuracy": 0.9328358208955224,
+        "brier": 0.05161589443683836,
+        "pr_auc_positive": 0.9723772150319363,
+        "pr_auc_negative": 0.9888197255578592
+      },
+      "mean_abs_shap": {
+        "value": 3.1504115344240993,
+        "ground_service": 0.954050063309731,
+        "cabin_staff": 0.8313913469054305,
+        "entertainment": 0.6812709060798993,
+        "food": 0.6496680176774559,
+        "seat_comfort": 0.5784182660764758
+      },
+      "odds_ratio_per_sd": {
+        "seat_comfort": 1.559557370749095,
+        "cabin_staff": 2.01646560325412,
+        "food": 1.7522539399781973,
+        "entertainment": 1.584018328067095,
+        "ground_service": 2.122197233600345,
+        "value": 8.20559466545861
+      },
+      "missing_rate_train": {
+        "seat_comfort": 0.027794204612655235,
+        "cabin_staff": 0.027202838557066823,
+        "food": 0.06091070372560615,
+        "entertainment": 0.18332347723240686,
+        "ground_service": 0.39030159668835007,
+        "value": 0.0017740981667652277
+      }
+    },
+    "premium-economy": {
+      "test_lightgbm": {
+        "n": 673,
+        "positive_rate": 0.1961367013372957,
+        "macro_f1": 0.9422466317686433,
+        "accuracy": 0.962852897473997,
+        "brier": 0.028085204468992677,
+        "pr_auc_positive": 0.9730180577610005,
+        "pr_auc_negative": 0.9968538099100778
+      },
+      "test_logistic": {
+        "n": 673,
+        "positive_rate": 0.1961367013372957,
+        "macro_f1": 0.9493167378683316,
+        "accuracy": 0.9673105497771174,
+        "brier": 0.026635680573535575,
+        "pr_auc_positive": 0.9755290338811861,
+        "pr_auc_negative": 0.9937145663712518
+      },
+      "mean_abs_shap": {
+        "value": 3.052422603969298,
+        "cabin_staff": 0.9774944102945301,
+        "ground_service": 0.9317455460168771,
+        "seat_comfort": 0.680246179739405,
+        "entertainment": 0.5031276329094364,
+        "food": 0.5019526384417735
+      },
+      "odds_ratio_per_sd": {
+        "seat_comfort": 1.9281524553449338,
+        "cabin_staff": 2.916705087923484,
+        "food": 1.7107878373928511,
+        "entertainment": 1.6149796935879381,
+        "ground_service": 2.0242315095964796,
+        "value": 8.318373282299701
+      },
+      "missing_rate_train": {
+        "seat_comfort": 0.021403840100723954,
+        "cabin_staff": 0.021718602455146365,
+        "food": 0.07774630154233554,
+        "entertainment": 0.13408876298394712,
+        "ground_service": 0.4091910607491344,
+        "value": 0.0012590494176896443
+      }
+    }
+  }
+}

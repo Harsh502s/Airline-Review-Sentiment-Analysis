@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airline Review Intelligence</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="ui/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
+        integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4"
+        crossorigin="anonymous"></script>
+<script src="ui/app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Airline Review Intelligence</h1>
+  <p id="coverage">Loading data...</p>
+  <p id="error" role="alert" hidden></p>
+</header>
+<main>
+  <section aria-labelledby="h-compare">
+    <h2 id="h-compare">Compare two airlines</h2>
+    <div class="row">
+      <label>Airline <select id="first"></select></label>
+      <label>Compare with <select id="second"></select></label>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <h3>Mean aspect rating, 1 to 5</h3>
+    <div class="chart"><canvas id="compare" role="img" aria-label="Aspect ratings of the two airlines; values in the table below"></canvas></div>
+    <details><summary>Table</summary><div id="compare-table" class="scroll"></div></details>
+  </section>
+
+  <section aria-labelledby="h-trends">
+    <h2 id="h-trends">Trends for <span class="name"></span></h2>
+    <h3>Share of positive reviews by month</h3>
+    <p class="note">The two sources label sentiment differently (recommended yes/no, and a 0 to 10 rating used from 2019-02-09 on), so compare each line with itself. Months with fewer than 5 reviews are left out.</p>
+    <div class="chart"><canvas id="share" role="img" aria-label="Monthly share of positive reviews"></canvas></div>
+    <h3>Aspect ratings by year (source A)</h3>
+    <div class="multiples" id="aspects"></div>
+  </section>
+
+  <section aria-labelledby="h-forecast">
+    <h2 id="h-forecast">Forecast</h2>
+    <p class="note" id="forecast-note"></p>
+    <div class="chart"><canvas id="forecast" role="img" aria-label="Monthly positive share and three month forecast"></canvas></div>
+  </section>
+
+  <section aria-labelledby="h-ask">
+    <h2 id="h-ask">Ask the reviews</h2>
+    <p class="note">Answers come from a sample of recent reviews, and every sentence cites them. Figures are computed with a read-only SQL query.</p>
+    <form id="ask">
+      <input id="question" minlength="3" maxlength="300" required aria-label="Question" placeholder="What do passengers say about lost baggage?">
+      <button>Ask</button>
+    </form>
+    <div id="answer" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="h-predict">
+    <h2 id="h-predict">Score a review</h2>
+    <form id="predict">
+      <textarea id="review" rows="3" minlength="3" maxlength="5000" required aria-label="Review text" placeholder="Paste or write a review"></textarea>
+      <button>Score</button>
+    </form>
+    <div id="scores" aria-live="polite"></div>
+  </section>
+</main>
+<footer>Review excerpts are short and link to their source. Reviewer names are not stored.</footer>
+</body>
+</html>

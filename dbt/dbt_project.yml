@@ -1,0 +1,12 @@
+name: airline_reviews
+version: "1.0.0"
+profile: airline_reviews
+model-paths: [models]
+test-paths: [tests]
+
+models:
+  airline_reviews:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

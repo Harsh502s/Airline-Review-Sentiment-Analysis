@@ -1,0 +1,37 @@
+# Render Blueprint: one free web service (512 MB) serving the API and the dashboard.
+services:
+  - type: web
+    name: airline-reviews
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        sync: false
+      # Hugging Face dataset repo with the serving bundle, and a read token for it.
+      - key: SERVING_REPO
+        sync: false
+      - key: HF_TOKEN
+        sync: false
+      # Qdrant Cloud keeps the index out of the service's memory. Leave empty to use the bundled one.
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: QDRANT_COLLECTION
+        value: reviews_eval
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_BASE_URL
+        sync: false
+      - key: ASK_LIMIT_PER_DAY
+        value: "100"

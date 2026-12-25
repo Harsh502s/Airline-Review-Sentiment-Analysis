@@ -1,0 +1,21 @@
+select
+    review_id,
+    md5(airline) as airline_key,
+    md5(route) as route_key,
+    md5(cabin) as cabin_key,
+    cast(strftime(review_date, '%Y%m%d') as integer) as date_key,
+    source,
+    split,
+    label,
+    language,
+    verified,
+    seat_comfort,
+    cabin_staff,
+    food,
+    entertainment,
+    ground_service,
+    value,
+    title,
+    text,
+    url
+from {{ ref('stg_reviews') }}

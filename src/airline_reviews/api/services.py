@@ -123,7 +123,7 @@ class Services:
 
     @cached_property
     def llm(self) -> LLM:
-        """Gemini with Groq fallback."""
+        """Groq with Gemini fallback."""
         return self._llm or LLM()
 
     @cached_property

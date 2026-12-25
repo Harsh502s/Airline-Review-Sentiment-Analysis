@@ -1,4 +1,4 @@
-"""One LLM interface: Gemini first, Groq as fallback, with a disk cache."""
+"""One LLM interface: Groq first, Gemini as fallback, with a disk cache."""
 import hashlib
 import json
 import os
@@ -6,10 +6,10 @@ from collections.abc import Callable
 from pathlib import Path
 
 # Checked against the providers' model pages on 2026-12-25; override with env vars.
-GEMINI_DEFAULT = "gemini-3.8-flash"
+GEMINI_DEFAULT = "gemini-3.5-flash-lite"
 GROQ_DEFAULT = "openai/gpt-oss-120b"
 # A provider that stalls must not block the request; the next one is tried instead.
-TIMEOUT_S = 30
+TIMEOUT_S = 15
 
 
 class LLMError(RuntimeError):
@@ -82,12 +82,12 @@ def _traced(name: str, call: Callable[[str, str, bool], str]) -> Callable[[str, 
 def env_providers() -> list[tuple[str, Callable[[str, str, bool], str]]]:
     """Providers that have an API key in the environment, in fallback order."""
     providers = []
-    if key := os.getenv("GEMINI_API_KEY"):
-        model = os.getenv("GEMINI_MODEL") or GEMINI_DEFAULT
-        providers.append((f"gemini:{model}", _traced(f"gemini:{model}", _gemini(model, key))))
     if key := os.getenv("GROQ_API_KEY"):
         model = os.getenv("GROQ_MODEL") or GROQ_DEFAULT
         providers.append((f"groq:{model}", _traced(f"groq:{model}", _groq(model, key))))
+    if key := os.getenv("GEMINI_API_KEY"):
+        model = os.getenv("GEMINI_MODEL") or GEMINI_DEFAULT
+        providers.append((f"gemini:{model}", _traced(f"gemini:{model}", _gemini(model, key))))
     return providers
 
 

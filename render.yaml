@@ -10,7 +10,7 @@ services:
       - key: GEMINI_API_KEY
         sync: false
       - key: GEMINI_MODEL
-        sync: false
+        value: gemini-3.5-flash-lite
       - key: GROQ_API_KEY
         sync: false
       - key: GROQ_MODEL

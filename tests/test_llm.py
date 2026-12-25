@@ -44,3 +44,9 @@ def test_env_config(monkeypatch, tmp_path):
 def test_parse_json():
     assert parse_json('```json\n{"a": 1}\n```') == {"a": 1}
     assert parse_json("nope") == parse_json("{bad}") == {}
+
+
+def test_groq_is_tried_before_gemini(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "x")
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    assert [name.split(":")[0] for name, _ in env_providers()] == ["groq", "gemini"]

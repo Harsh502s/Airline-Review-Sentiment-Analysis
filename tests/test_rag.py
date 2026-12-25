@@ -170,3 +170,13 @@ def test_ordinary_text_is_not_stripped(store, tmp_path):
     text = "The A-380 and B-737 (A380) were late, e.g. 2 hours.The crew (both of them) apologised."
     llm, _ = fake_llm(tmp_path, {"sentences": [{"text": text, "citations": ["a-2"]}]})
     assert generate("q", store.search("baggage"), llm).text == f"{text} [a-2]"
+
+
+def test_collection_name_applies_to_cloud_only(monkeypatch):
+    from airline_reviews.rag.store import collection_from_env
+
+    monkeypatch.setenv("QDRANT_COLLECTION", "other")
+    monkeypatch.delenv("QDRANT_URL", raising=False)
+    assert collection_from_env() == "reviews"
+    monkeypatch.setenv("QDRANT_URL", "https://qdrant.invalid")
+    assert collection_from_env() == "other"

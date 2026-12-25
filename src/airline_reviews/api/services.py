@@ -108,14 +108,12 @@ class Services:
         """Search and SQL over the bundle, or Qdrant Cloud when QDRANT_URL is set."""
         with self._lock:
             if self._tools is None:
-                from airline_reviews.rag.store import Store, client_from_env
+                from airline_reviews.rag.store import Store, client_from_env, collection_from_env
 
                 client = (client_from_env() if os.getenv("QDRANT_URL")
                           else QdrantClient(path=str(self._path(self.data / "qdrant"))))
                 sql = SQLTool(str(self._path(self.data / "reviews.parquet")))
-                # The bundled local index is always "reviews"; the variable names a Cloud collection.
-                name = os.getenv("QDRANT_URL") and os.getenv("QDRANT_COLLECTION")
-                store = Store(client, LeanEmbedder(), name or "reviews")
+                store = Store(client, LeanEmbedder(), collection_from_env())
                 if not client.collection_exists(store.collection):
                     raise Unavailable("Qdrant has no such collection; index the reviews first")
                 self._tools = Tools(store, sql)

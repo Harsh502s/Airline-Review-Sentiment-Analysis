@@ -5,7 +5,7 @@ from airline_reviews.agents.sql import SQLTool
 from airline_reviews.rag.answer import retrieve
 from airline_reviews.rag.query import QueryPlan
 from airline_reviews.rag.rerank import reranker_from_env
-from airline_reviews.rag.store import Hit, Store
+from airline_reviews.rag.store import Hit, Store, collection_from_env
 
 
 class Tools:
@@ -25,7 +25,7 @@ class Tools:
         from airline_reviews.rag.embed import FastEmbedder
         from airline_reviews.rag.store import client_from_env
 
-        return Store(client_from_env(), FastEmbedder())
+        return Store(client_from_env(), FastEmbedder(), collection_from_env())
 
     @cached_property
     def sql(self) -> SQLTool:

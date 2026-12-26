@@ -32,13 +32,13 @@ def test_quota_and_other_errors_are_clear_and_hide_messages(tmp_path):
 
 
 def test_env_config(monkeypatch, tmp_path):
-    for name in ("GEMINI_API_KEY", "GROQ_API_KEY", "GEMINI_MODEL", "GROQ_MODEL"):
+    for name in ("GEMINI_API_KEY", "GROQ_API_KEY", "GEMINI_MODELS", "GROQ_MODELS"):
         monkeypatch.delenv(name, raising=False)
     with pytest.raises(LLMError, match="GEMINI_API_KEY"):
         LLM(cache_dir=tmp_path).complete("q")
     monkeypatch.setenv("GROQ_API_KEY", "x")
-    monkeypatch.setenv("GROQ_MODEL", "custom")
-    assert [n for n, _ in env_providers()] == ["groq:custom"]
+    monkeypatch.setenv("GROQ_MODELS", "custom, other")
+    assert [n for n, _ in env_providers()] == ["groq:custom", "groq:other"]
 
 
 def test_parse_json():
@@ -49,4 +49,29 @@ def test_parse_json():
 def test_groq_is_tried_before_gemini(monkeypatch):
     monkeypatch.setenv("GROQ_API_KEY", "x")
     monkeypatch.setenv("GEMINI_API_KEY", "x")
-    assert [name.split(":")[0] for name, _ in env_providers()] == ["groq", "gemini"]
+    vendors = [name.split(":")[0] for name, _ in env_providers()]
+    assert vendors == ["groq"] * 3 + ["gemini"] * 5
+
+
+def test_every_model_is_tried_and_failed_ones_go_last(tmp_path):
+    tried = []
+
+    def model(name, reply):
+        def call(*_):
+            tried.append(name)
+            if reply is None:
+                raise Quota()
+            return reply
+
+        return name, call
+
+    llm = LLM([model("a", None), model("b", None), model("c", "<think>x</think>hi")], tmp_path)
+    assert llm.complete("q1") == "hi" and tried == ["a", "b", "c"]
+    tried.clear()
+    assert llm.complete("q2") == "hi" and tried == ["c"]
+
+
+def test_stops_starting_models_after_the_budget(tmp_path, monkeypatch):
+    monkeypatch.setattr("airline_reviews.llm.BUDGET_S", -1)
+    with pytest.raises(LLMQuotaError):
+        LLM([("a", boom(Quota())), ("b", lambda *_: "hi")], tmp_path).complete("q")

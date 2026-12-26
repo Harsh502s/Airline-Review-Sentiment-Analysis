@@ -9,11 +9,7 @@ services:
     envVars:
       - key: GEMINI_API_KEY
         sync: false
-      - key: GEMINI_MODEL
-        value: gemini-3.5-flash-lite
       - key: GROQ_API_KEY
-        sync: false
-      - key: GROQ_MODEL
         sync: false
       # Hugging Face dataset repo with the serving bundle, and a read token for it.
       - key: SERVING_REPO

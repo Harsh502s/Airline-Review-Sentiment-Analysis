@@ -21,7 +21,7 @@ flowchart LR
   N --> API
   API --> UI[dashboard]
   API --> G[LangGraph agent: review search, read-only SQL, refuse]
-  G --> L[Groq, then Gemini]
+  G --> L[3 Groq models, then 5 Gemini models]
   W[weekly GitHub Action] --> B
   W --> X[contract and drift check]
 ```

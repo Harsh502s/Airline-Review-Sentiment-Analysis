@@ -40,7 +40,7 @@ The BM25 model is already inside the image. The reranker, if switched on, downlo
    `reports/forecast.json` must be committed: the image copies it.
 5. **Render**: New > Blueprint > choose the repository (`render.yaml`). Enter:
    `GEMINI_API_KEY`, `GROQ_API_KEY`, `SERVING_REPO=<user>/airline-serving`, `HF_TOKEN` (a **read**
-   token), `QDRANT_URL`, `QDRANT_API_KEY`, and optionally `GEMINI_MODEL`, `GROQ_MODEL` and the three
+   token), `QDRANT_URL`, `QDRANT_API_KEY`, and optionally `GEMINI_MODELS`, `GROQ_MODELS` and the three
    `LANGFUSE_*` variables. `QDRANT_COLLECTION` is already set.
 6. **Check** `https://<service>.onrender.com/health` returns `"status": "ok"`, then open the site and
    ask one question. Watch the memory graph in Render during that first question.
